@@ -20,10 +20,6 @@ updated: 2026-10-30
 ### 2. Jamiyat Tuzilishi va Qoidalar
 *Jekson atrofida shakllangan siyosiy va ijtimoiy tizim:*
 Jekson hokimiyatni ushlab turish va rivojlantirish uchun 3 ta asosiy yo'nalishni (variantni) birlashtirgan:
-- **Ayollar Kengashi (7-variant):** Asosiy 12 ta ayol Kengashni tashkil qiladi. Ular davlatdagi "oq uy" yoki yuqori palata kabi eng muhim ishlarni hal qilishadi.
-- **Marosim va An'ana (11-variant):** Jekson bilan yaqinlik shaxsiy masala emas, balki maxsus marosimlar orqali qonuniylashtiriladigan madaniy majburiyat va sharaf.
-- **Reyting Tizimi (13-variant):** Boshqa ayollar mehnat va sodiqlik asosida baholanadi. Jeksonga yaqinlik maqom va obro' beradi.
-- **Uzoq Safarlar (Cheklovlar):** Jekson orolni kashf qilish uchun safarga chiqqanda (masalan, 1 oylik limit), ayollar uchun maxsus "Eliksir" yoki "Tumor" qoldirib ketadi, bu ularni kutishga va qaramlikni ushlab turishga xizmat qiladi.
 
 ### 3. Timeline (Xronologiya)
 *Vaqt o'qidagi o'zgarishlar:*
