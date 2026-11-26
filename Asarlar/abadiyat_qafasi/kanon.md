@@ -19,7 +19,7 @@ updated: 2026-10-30
 
 ### 2. Jamiyat Tuzilishi va Qoidalar
 *Jekson atrofida shakllangan siyosiy va ijtimoiy tizim:*
-Jekson hokimiyatni ushlab turish va rivojlantirish uchun 3 ta asosiy yo'nalishni (variantni) birlashtirgan:
+Jekson hokimiyatni o'zi boshqaradi. Kengash, reyting va marosim mexanikalari bu olamning o'z kanoni emas — pastdagi "Qarzga olingan bloklar" bo'limiga qarang.
 
 ### 3. Timeline (Xronologiya)
 *Vaqt o'qidagi o'zgarishlar:*
