@@ -1,7 +1,7 @@
 ---
-status: archive
-work: umumiy
-updated: 2026-10-30
+status: tahlil
+work: soya_hukmdori
+updated: 2026-11-26
 ---
 
 # 100-307 Turnlar: 100% To'liq G'oyalar va Mikro-Lego Bloklari Katalogi

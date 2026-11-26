@@ -1,7 +1,7 @@
 ---
 status: archive
-work: umumiy
-updated: 2026-10-30
+work: 9_kitob
+updated: 2026-11-26
 ---
 
 # "9 Great Book" haqidagi suhbatlar tarixi
