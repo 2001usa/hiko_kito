@@ -10,19 +10,20 @@ Bu repo — Obsidian ombori. Qoidalar qisqa va majburiy.
 
 ## Frontmatter (har faylda majburiy)
 
-```yaml
----
-status: canon
-work: soya_hukmdori
-updated: 2026-10-29
----
-```
+    ---
+    status: canon
+    work: soya_hukmdori
+    updated: 2026-10-29
+    ---
 
 `status` qiymatlari:
 - `canon` — foydalanuvchi tasdiqlagan, o'zgarmas
 - `branch` — ochiq variant, hali tanlanmagan
 - `rejected` — rad etilgan, qaytarilmaydi
-- `proposal` — AI yoki boshqa manbadan kelgan, tasdiq kutayotgan
+- `proposal` — tasdiq kutayotgan taklif
+- `tahlil` — asar ustidagi tahliliy hujjat
+- `common` — bir necha asarga tegishli umumiy katalog
+- `archive` — xom dump, faqat manba
 - `meta` — hujjatning o'zi haqida (konvensiya, indeks)
 
 ## Chegara qoidasi
@@ -31,14 +32,17 @@ updated: 2026-10-29
 3. Foydalanuvchi "yo'q" desa — `rejected.md` ga, sababi bilan.
 4. `kanon.md` dagi qoidani AI o'zgartira olmaydi, faqat taklif qiladi.
 
+## Asar chegarasi
+Bir asar kanoniga boshqa asar mexanikasi faqat "Qarzga olingan bloklar" bo'limi orqali va havola bilan kiradi. Nusxa ko'chirilmaydi.
+
 ## Papka
 - papka — **asar** bo'yicha
 - status papkada emas, frontmatter'da
-- `_common/` — bir nechta asarga tegishli
+- `_common/` — bir necha asarga tegishli
 - `_arxiv/` — xom matn, eksport, eski nusxalar (o'qish uchun emas)
 
 ## Commit xabari
-`<asar>: <feat|fix|move>: <qisqa mazmun>`
+`<asar>: <feat|fix|move|canon>: <qisqa mazmun>`
 
 Misol: `soya_hukmdori: feat: kotiba personaji qo'shildi`
 Kanon o'zgarishi alohida: `soya_hukmdori: canon: ovoz berish qoidasi aniqlashtirildi`
@@ -48,10 +52,3 @@ Kanon o'zgarishi alohida: `soya_hukmdori: canon: ovoz berish qoidasi aniqlashtir
 - `_common/` dan nusxa ko'chirish (havola ishlatiladi)
 - xom matnni ildizda saqlash
 - `status` siz fayl yaratish
-
-## Qo'shimcha statuslar
-- `tahlil` — asar ustidagi tahliliy hujjat
-- `archive` — xom dump, faqat manba
-
-## Asar chegarasi
-Bir asar kanoniga boshqa asar mexanikasi faqat "Qarzga olingan bloklar" bo'limi orqali va havola bilan kiradi. Nusxa ko'chirilmaydi.
