@@ -1,6 +1,6 @@
 ---
-status: branch
-work: soya_hukmdori
+status: canon
+work: sim_5000
 updated: 2026-10-29
 ---
 
@@ -35,3 +35,6 @@ Ushbu simulyatsiya modeli insonlarning mutlaq manqurtlashgan, texnologik va ijti
 ## 5. Ta'lim Tizimi (Maktab)
 - **Erta Yuvilgan Miyalar:** Yosh qizlar va o'g'il bolalarga maktabdagi Anatomiya darslarida "Cidga xizmat qilish - sivilizatsiya poydevori" degan g'oya amaliy tarzda tushuntiriladi.
 - Maktabning o'zida yashirin va ochiq amaliyotlar bo'lishi normal holat. Homilador bo'lgan qiz eng katta imtiyoz egasiga aylanadi va uning oilasi ham shu imtiyozdan bahramand bo'ladi.
+
+---
+> **Chegara:** mustaqil asar. Soya Hukmdori kanoniga zid mexanikalar (klonlash, 5000 aholi) shu yerda qonuniy.

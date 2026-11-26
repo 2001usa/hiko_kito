@@ -1,6 +1,6 @@
 ---
-status: proposal
-work: soya_hukmdori
+status: canon
+work: qishloq_izolyatsiya
 updated: 2026-10-30
 ---
 
@@ -28,3 +28,6 @@ Ushbu simulyatsiya texnologiyalarsiz, yopiq (mikro-makon) qishloqda amalga oshir
 
 ## 5. Uy Ichidagi Maishiy Suhbatlar
 - Xiyonat shu qadar rutinga aylanib ketganki, ona-qiz ovqat qilayotganda ham huddi kir yoyish yoki mol sog'ish haqida gaplashgandek mexanik tarzda bu jarayonni muhokama qilishadi. Barcha his-tuyg'u, ehtiros faqat ichkarida, erkaklardan yashirilgan "qora quti"da qoladi.
+
+---
+> **Chegara:** mustaqil asar. Cid bu yerda ilohiy emas, oddiy oqsoqol.

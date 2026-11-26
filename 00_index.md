@@ -1,23 +1,19 @@
 ---
 status: meta
-updated: 2026-10-29
+work: umumiy
 ---
 
 # Indeks
 
-## Holat bo'yicha
-- Kanon: `status: canon` bilan qidiring
-- Ochiq variantlar: `status: branch`
-- Rad etilganlar: `status: rejected`
-- Tasdiq kutayotgan: `status: proposal`
+| Asar | Kanon | Ochiq | Rad | Tahlil |
+|---|---|---|---|---|
+| Soya Hukmdori | [[soya_hukmdori/kanon]] | [[soya_hukmdori/branch]] | [[soya_hukmdori/rejected]] | [[soya_hukmdori/tahlil/adabiy]] |
+| Abadiyat Qafasi | [[abadiyat_qafasi/kanon]] | — | — | — |
+| Frederin | [[frederin/kanon]] | — | — | — |
+| Free God | [[free_god/kanon]] | — | — | — |
+| Sim 5000 | [[sim_5000/kanon]] | — | — | — |
+| Qishloq izolyatsiyasi | [[qishloq_izolyatsiya/kanon]] | — | — | — |
+| 9 Kitob | [[9_kitob/00_reja]] | — | — | — |
 
-## Asarlar
-| Asar | Kanon | Ochiq | Rad etilgan |
-|---|---|---|---|
-| Soya Hukmdori | [[kanon]] | [[branch]] | [[rejected]] |
-| Abadiyat Qafasi | [[kanon]] | [[branch]] | [[rejected]] |
-| Frederin | [[kanon]] | [[branch]] | [[rejected]] |
-| Free God | [[kanon]] | [[branch]] | [[rejected]] |
-
-## Ogohlantirish
-`variantlar/` papkasidagi fayllar **kanon emas**. Ular muqobil model, faqat havola bilan chaqiriladi.
+Umumiy: [[universe]] · [[bloklar]] · [[modellar]]
+Xom arxiv: `_arxiv/` — o'qish uchun emas.

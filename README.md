@@ -1,6 +1,6 @@
 # hk_bk — badiiy asarlar ombori
 
-Obsidian eslatmalar arxivi. 4 ta mustaqil asar va umumiy g'oyalar katalogi.
+Obsidian ombori. 6 ta badiiy asar, 1 ta nobadiiy loyiha, umumiy katalog.
 
 Boshlash: [`00_index.md`](00_index.md) · Qoidalar: [`CONVENTIONS.md`](CONVENTIONS.md)
 
@@ -9,10 +9,15 @@ Boshlash: [`00_index.md`](00_index.md) · Qoidalar: [`CONVENTIONS.md`](CONVENTIO
 - [`abadiyat_qafasi/`](Asarlar/abadiyat_qafasi/kanon.md)
 - [`frederin/`](Asarlar/frederin/kanon.md)
 - [`free_god/`](Asarlar/free_god/kanon.md)
+- [`sim_5000/`](Asarlar/sim_5000/kanon.md)
+- [`qishloq_izolyatsiya/`](Asarlar/qishloq_izolyatsiya/kanon.md)
+
+## Loyihalar
+- [`9_kitob/`](Loyihalar/9_kitob/00_reja.md) — nobadiiy turkum
 
 ## Umumiy
-- [`_common/lego_blocks.md`](_common/lego_blocks.md)
-- [`_common/simulations_catalog.md`](_common/simulations_catalog.md)
+- [`_common/bloklar.md`](_common/bloklar.md)
+- [`_common/modellar.md`](_common/modellar.md)
 - [`_common/universe.md`](_common/universe.md)
 
-Xom suhbat tarixi va JSON eksportlar — `_arxiv/`.
+Xom dump va JSON eksportlar — `_arxiv/`.

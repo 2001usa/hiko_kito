@@ -48,3 +48,10 @@ Kanon o'zgarishi alohida: `soya_hukmdori: canon: ovoz berish qoidasi aniqlashtir
 - `_common/` dan nusxa ko'chirish (havola ishlatiladi)
 - xom matnni ildizda saqlash
 - `status` siz fayl yaratish
+
+## Qo'shimcha statuslar
+- `tahlil` — asar ustidagi tahliliy hujjat
+- `archive` — xom dump, faqat manba
+
+## Asar chegarasi
+Bir asar kanoniga boshqa asar mexanikasi faqat "Qarzga olingan bloklar" bo'limi orqali va havola bilan kiradi. Nusxa ko'chirilmaydi.

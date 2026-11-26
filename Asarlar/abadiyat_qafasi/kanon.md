@@ -35,3 +35,11 @@ Jekson hokimiyatni ushlab turish va rivojlantirish uchun 3 ta asosiy yo'nalishni
 *Asar ichidagi simulyatsiya muhiti:*
 - Orolning o'zi butun boshli "Simulyator" vazifasini o'taydi. Yuz bergan hodisalar tasodif emas, *"ataylab kimdir buni qilgan kabi"* degan ehtimol mavjud.
 - Orol tashqi dunyodan uzilgan ulkan laboratoriya bo'lib, inson genetikasi, ijtimoiy boshqaruv va 1 erkakli sivilizatsiya tajribasi o'tkaziladigan yopiq muhitdir.
+
+## Qarzga olingan bloklar (Cid olamidan)
+
+Bu mexanikalar Jackson olamining o'z kanoni emas — umumiy katalogdan olingan:
+- 12 ayol kengash → [[modellar]] 3-model
+- reyting tizimi → [[modellar]] 3-model
+- marosim orqali qonuniylashtirish → [[bloklar]] 2-bo'lim
+- eliksir / tumor → [[bloklar]] 3-bo'lim
