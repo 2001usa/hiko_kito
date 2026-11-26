@@ -1,19 +1,24 @@
 ---
 status: meta
 work: umumiy
+updated: 2026-11-26
 ---
 
 # Indeks
 
+Holat bo'yicha qidiruv: `status: canon`, `status: branch`, `status: rejected`, `status: proposal`.
+
 | Asar | Kanon | Ochiq | Rad | Tahlil |
 |---|---|---|---|---|
-| Soya Hukmdori | [[soya_hukmdori/kanon]] | [[soya_hukmdori/branch]] | [[soya_hukmdori/rejected]] | [[soya_hukmdori/tahlil/adabiy]] |
-| Abadiyat Qafasi | [[abadiyat_qafasi/kanon]] | — | — | — |
-| Frederin | [[frederin/kanon]] | — | — | — |
-| Free God | [[free_god/kanon]] | — | — | — |
-| Sim 5000 | [[sim_5000/kanon]] | — | — | — |
-| Qishloq izolyatsiyasi | [[qishloq_izolyatsiya/kanon]] | — | — | — |
-| 9 Kitob | [[9_kitob/00_reja]] | — | — | — |
+| Soya Hukmdori | [[Asarlar/soya_hukmdori/kanon]] | [[Asarlar/soya_hukmdori/branch]] | [[Asarlar/soya_hukmdori/rejected]] | [[Asarlar/soya_hukmdori/tahlil/adabiy]] |
+| Abadiyat Qafasi | [[Asarlar/abadiyat_qafasi/kanon]] | — | — | — |
+| Frederin | [[Asarlar/frederin/kanon]] | — | — | — |
+| Free God | [[Asarlar/free_god/kanon]] | — | — | — |
+| Sim 5000 | [[Asarlar/sim_5000/kanon]] | [[Asarlar/sim_5000/prompt]] | — | — |
+| Qishloq izolyatsiyasi | [[Asarlar/qishloq_izolyatsiya/kanon]] | — | — | — |
+| 9 Kitob | [[Loyihalar/9_kitob/00_reja]] | — | — | [[Loyihalar/9_kitob/manba_tahlil]] |
 
-Umumiy: [[universe]] · [[bloklar]] · [[modellar]]
+Umumiy: [[_common/universe]] · [[_common/bloklar]] · [[_common/modellar]]
 Xom arxiv: `_arxiv/` — o'qish uchun emas.
+
+`variantlar/` yo'q — har model o'z asar papkasida.

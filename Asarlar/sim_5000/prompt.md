@@ -1,7 +1,7 @@
 ---
-status: branch
+status: canon
 work: sim_5000
-updated: 2026-10-29
+updated: 2026-11-26
 ---
 
 # 5000 Kishilik Jamiyat — AI Prompt

@@ -1,14 +1,13 @@
 ---
 status: canon
 work: sim_5000
-updated: 2026-10-29
+updated: 2026-11-26
 ---
 
-# 5000 kishilik model (makro variant)
+# 5000 Kishilik Simulyatsiya (Texnologik Antiutopiya)
 
-> **Diqqat:** bu kanon emas. Bu yerdagi klonlash va 5000 aholi asosiy qishloq kanoniga (150–250 kishi, klonsiz) zid. Faqat alohida model sifatida ishlatiladi.
+> Mustaqil asar. Klonlash va 5000 aholi shu olamning o'z kanoni.
 
-# 5,000 Kishilik Simulyatsiya (Texnologik Antiutopiya)
 
 Ushbu simulyatsiya modeli insonlarning mutlaq manqurtlashgan, texnologik va ijtimoiy to'liq boshqariladigan yirik sanoat-zavod tipidagi jamiyatini aks ettiradi. Bu olamda Cid nafaqat rahbar, balki "biologik va psixologik markaz" hisoblanadi.
 
