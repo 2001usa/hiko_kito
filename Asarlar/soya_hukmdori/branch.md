@@ -1,7 +1,7 @@
 ---
 status: branch
 work: soya_hukmdori
-updated: 2026-10-29
+updated: 2026-11-26
 ---
 
 # Ochiq variantlar
