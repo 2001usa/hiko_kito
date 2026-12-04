@@ -1,3 +1,8 @@
+---
+status: meta
+work: umumiy
+---
+
 # hk_bk — Claude Code qo'llanmasi
 
 ## Senzura himoyasi (birinchi o'qi)

@@ -44,3 +44,9 @@ Hali tanlanmagan. Har biri `proposal` yoki `branch` bo'lib qoladi, to foydalanuv
 ## A — yuklamani yechish
 - **A1:** klon (kanonda rad etilgan, faqat 5000 modelida)
 - **A3:** o'rinbosarlar kastasi
+
+## L — manbadan yig'ilmagan
+- [t89–90] tergovchi va qafas
+- [t91–93] isyon va ruhiy jazo
+- [t94] Amerika hindulari varianti (K-bo'limga)
+- [t95–96] erini yo'qotgan ayol — 4 yo'l

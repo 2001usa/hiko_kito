@@ -1,3 +1,8 @@
+---
+status: meta
+work: umumiy
+---
+
 # Konvensiyalar
 
 Bu repo — Obsidian ombori. Qoidalar qisqa va majburiy.
@@ -7,6 +12,7 @@ Bu repo — Obsidian ombori. Qoidalar qisqa va majburiy.
 - bo'shliq, qavs, kirill, emoji yo'q
 - personaj fayli — ism bilan: `agnes.md`
 - sana prefiksi yo'q (u commit tarixida bor)
+- istisno: README.md (GitHub ko'rinishi)
 
 ## Frontmatter (har faylda majburiy)
 
