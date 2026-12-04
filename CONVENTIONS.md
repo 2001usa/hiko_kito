@@ -46,6 +46,14 @@ Bir asar kanoniga boshqa asar mexanikasi faqat "Qarzga olingan bloklar" bo'limi 
 - status papkada emas, frontmatter'da
 - `_common/` — bir necha asarga tegishli
 - `_arxiv/` — xom matn, eksport, eski nusxalar (o'qish uchun emas)
+- `_goyalar/` — kirish qutisi, hech qachon to'g'ridan-to'g'ri asar papkasiga yozilmaydi
+
+## G'oya aylanishi
+1. G'oya `_goyalar/` ga tushadi, `mos:` ga asar nomi yoziladi.
+2. Yetilganda o'sha asarning `branch.md` siga havola qo'yiladi.
+3. Asar tanlasa — `branch.md`, keyin `kanon`. Tanlamasa — `_arxiv/`.
+4. 30 kun tegilmasa — `_arxiv/` ga.
+5. Material yetarli bo'lsa — alohida asar bo'lib `Asarlar/` ga ko'chadi.
 
 ## Commit xabari
 `<asar>: <feat|fix|move|canon>: <qisqa mazmun>`

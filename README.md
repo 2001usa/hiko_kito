@@ -1,4 +1,12 @@
+---
+status: meta
+work: umumiy
+updated: 2026-11-26
+---
+
 # hk_bk — badiiy asarlar ombori
+
+> Matnlar 16+. Ba'zi boblar ochiq mazmun bilan.
 
 Obsidian ombori. 6 ta badiiy asar, 1 ta nobadiiy loyiha, umumiy katalog.
 

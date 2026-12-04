@@ -2,4 +2,5 @@
 .obsidian/workspace-mobile.json
 .DS_Store
 .trash/
-_media/
+_media/*
+!_media/README.md
