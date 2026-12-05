@@ -24,7 +24,7 @@ Aka-uka: [[Asarlar/sim_5000/kanon]] · [[Asarlar/qishloq_izolyatsiya/kanon]]
 - 30–50 xonadon, 150–250 kishi
 - 45 ayol, 45 er
 - ayollar: 30 oddiy, 10 hijobli (niqob), 5 sadoqatli
-- ismlar: Agnes, Izabella, Klara, Anna, Elza; erkaklar: Jack, Tomas, Ralf, Osvald
+- ismlar: Agnes, Izabella, Klara, Anna, Elza, Nigora; erkaklar: Jack, Tomas, Ralf, Osvald, Bertran
 
 ## Cid
 - fon qahramoni, nogiron emas
@@ -73,7 +73,7 @@ Aka-uka: [[Asarlar/sim_5000/kanon]] · [[Asarlar/qishloq_izolyatsiya/kanon]]
 ## Siyosat
 - Cid ovoz berish orqali mer bo'ladi (90 ovoz — har xonadondan ikki: xotin va er)
 - Ovoz ochiq: har xotin va er nomni baland aytadi, imom tosh bilan sanaydi. Yozuv yo'q.
-- tizimga ochiq qarshi chiqadigan qahramon yo'q
+- tizimga ochiq qarshi chiqadigan bitta qahramon bor: Anna. U yolg'iz qoladi va yutqazadi
 - **Ochiq:** bob soni — 22 dan boshlanadi, kengayadi
 
 ## Til va ohang
