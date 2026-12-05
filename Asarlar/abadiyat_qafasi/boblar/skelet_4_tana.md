@@ -98,5 +98,91 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 - Jekson ko'madi. Hech kim yig'lamaydi — yig'lash hali odat emas.
 - Bilim: Jekson ham qariyapti, lekin sekin.
 
+### 16-bob — To'ldirish
+- Yil: 130. Joy: Filtr uyi, maydon.
+- Filtr bir kunda yigirma marta chaqiriladi. O'n ikkidan oshadi, yiqiladi, ikki hafta tiklanmaydi.
+- Navbat to'xtaydi. Kengash birinchi marta ochiq aytadi: filtr bitta.
+- Nima buziladi: teginish yetmay qoladi.
+
+### 17-bob — Qora suv
+- Yil: 140. Joy: g'arb, qozon.
+- Kimyogar g'or mineralini tuyadi, filtrning teri bilan qoradi. Qora, achchiq suyuqlik chiqadi.
+- Ichgan odam qaytadi, lekin ko'ngli ayniydi, uch soat yotadi. Keyin ishlaydi.
+- Bilim: teginishsiz ham bo'larkan.
+
+### 18-bob — O'lchov
+- Yil: 150. Joy: g'arb, ombor.
+- Erituvchi qozonni kattalashtiradi. Filtr endi xizmat qilmaydi — oyiga bir marta sog'iladi.
+- Filtr uyi bo'shab qoladi. Elizabet eski teginish usulini qog'ozga yozib qo'yadi.
+- Nima buziladi: filtr odam bo'lishdan chiqadi, manbaga aylanadi.
+
+### 19-bob — Bilmagan avlod
+- Yil: 160. Joy: qishloq.
+- Teginishni bilmagan birinchi avlod o'sadi. Ular uchun eliksir non bilan bir qatorda.
+- Jekson tengdoshlarining oxirgisini ko'madi.
+- Bilim: yo'qotish emas, almashtirish bo'ldi.
+
+### 20-bob — Qayta sanov
+- Yil: 200. Joy: ombor, kengash.
+- Kengash sanov qiladi. Raqam Veranikidan farq qiladi: zaxira qirq emas, o'n ikki yil.
+- Vera "sarf oshgan" deydi. Hech kim hisobni qayta tekshirmaydi.
+- Nima buziladi: raqam birinchi marta yolg'on aytadi.
+
+### 21-bob — Ayblov
+- Yil: 200. Joy: maydon, sahna.
+- O'n ikki matriarx chaqiriladi. Ayblov: kodni ular biladi, demak ular.
+- Har biri kalitini ko'rsatadi. Kalitlar joyida, eliksir yo'q.
+- Bilim: aybdor topilmadi, lekin ayblov qoldi.
+
+### 22-bob — Kalit
+- Yil: 201. Joy: ombor eshigi.
+- Kengash kalitlarni yig'adi — "tartib uchun". Eshik endi bitta qulf bilan ochiladi.
+- Vera hisobni o'zi yuritadi. Raqam yana qirq yilga qaytadi.
+- Nima buziladi: hisobni yolg'on aytsa, hech kim tekshira olmaydi.
+
+### 23-bob — Sara
+- Yil: 202. Joy: kengash, sahna.
+- Sara filtrni almashtirish yo'lini taklif qiladi: eliksirsiz, yangi filtrlar.
+- Kengash Vera tomonga o'tadi. Sara yolg'iz qoladi. Filtr uyi unga beriladi — ya'ni chetga suriladi.
+
+### 24-bob — So'nish
+- Yil: 350. Joy: qishloq, darvoza.
+- Yangi avlodda issiqlik kamayadi. Qobiliyatlar kuchsiz, lekin odam ko'p.
+- Radar minorasi bo'sh qoladi — ko'tariladigan odam qolmagan.
+- Bilim: muammo o'z-o'zidan so'nmoqda, lekin hech kim buni bilmaydi.
+
+### 25-bob — Ortiqcha
+- Yil: 400. Joy: maydon, sahna.
+- Marosimda Jekson endi oldingi qatorda emas, sahnaning chetida turadi.
+- Strateg uning o'rniga gapiradi. Jekson buni aytmaydi.
+
+### 26-bob — Eski hisob
+- Yil: 430. Joy: ombor.
+- Zaxira yetti yil. Kengash tarqatishni kamaytiradi va e'lon qilmaydi.
+- Charchaganlar hovlisi to'ladi. Ular ko'chada ko'rinmaydi.
+
+### 27-bob — Filtrning oxiri
+- Yil: 450. Joy: Filtr uyi.
+- Oxirgi filtr o'ladi. Yangi filtr chiqmaydi — avlod so'nmoqda.
+- Elizabet (keksa) filtrni hech qachon tushunmaganini birinchi marta ochiq aytadi.
+- Bilim: tushuntirilmagan narsa o'lib ketdi.
+
+### 28-bob — Aytilgan gap
+- Yil: 470. Joy: kengash.
+- Jekson plastinani ko'rsatadi va "bu orol tabiiy emas" deydi.
+- Hech kim ishonmaydi. Sara ham jim qoladi.
+- Bilim: dalil bor, o'quvchi yo'q.
+
+### 29-bob — Qabr
+- Yil: 495. Joy: qishloq cheti.
+- Jekson o'zi uchun qabr qazdiradi. Uch kun ichida o'ladi.
+- Hech kim marosim qilmaydi — qanday ko'mish unutilgan.
+
+### 30-bob — Haykal
+- Yil: 500, keyin. Joy: maydon, sahna.
+- Sahnaning chetiga tosh haykal qo'yiladi. Yuzi o'xshamaydi.
+- Marosim davom etadi, eliksir tarqatiladi — lekin endi hech kim issiqlikdan o'lmaydi.
+- Oxirgi jumla: haykalga hech kim qaramaydi.
+
 ## Bog'liq
 [[Asarlar/abadiyat_qafasi/kanon]] · [[Asarlar/abadiyat_qafasi/boblar/skelet_1_qatlam]] · [[Asarlar/abadiyat_qafasi/boblar/skelet_2_mushak]] · [[Asarlar/abadiyat_qafasi/boblar/skelet_3_teri]]
