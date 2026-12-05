@@ -36,6 +36,7 @@ Aka-uka: [[Asarlar/sim_5000/kanon]] · [[Asarlar/qishloq_izolyatsiya/kanon]]
 
 ## Erkaklar
 - rashk yo'q, g'urur bor
+- erkaklar "ko'r" — majoziy: sezmaydi, payqamaydi. Chinakam ko'r faqat imom.
 - faqat Cid jismonan ishtirok etadi
 - kontratseptiv bilan yashaydi
 - hamma bola Cidniki, qonuniy otaga yoziladi
@@ -70,7 +71,7 @@ Aka-uka: [[Asarlar/sim_5000/kanon]] · [[Asarlar/qishloq_izolyatsiya/kanon]]
 - ayolga: C toifa surgun, enteriz, ommaviy kamsitish
 
 ## Siyosat
-- Cid ovoz berish orqali mer bo'ladi (90 ovoz)
+- Cid ovoz berish orqali mer bo'ladi (90 ovoz — har xonadondan ikki: xotin va er)
 - tizimga ochiq qarshi chiqadigan qahramon yo'q
 - **Ochiq:** bob soni — 22 dan boshlanadi, kengayadi
 
