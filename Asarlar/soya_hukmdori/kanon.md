@@ -83,4 +83,4 @@ Aka-uka: [[Asarlar/sim_5000/kanon]] · [[Asarlar/qishloq_izolyatsiya/kanon]]
 - **tizim ichkaridan qulaydi**
 
 ## Bog'liq
-[[branch]] · [[rejected]] · [[tahlil/adabiy]]
+[[Asarlar/soya_hukmdori/branch]] · [[Asarlar/soya_hukmdori/rejected]] · [[Asarlar/soya_hukmdori/tahlil/adabiy]]

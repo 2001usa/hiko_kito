@@ -35,7 +35,7 @@ Jekson hokimiyatni o'zi boshqaradi. Kengash, reyting va marosim mexanikalari bu 
 ## Qarzga olingan bloklar (Cid olamidan)
 
 Bu mexanikalar Jackson olamining o'z kanoni emas — umumiy katalogdan olingan:
-- 12 ayol kengash → [[modellar]] 3-model
-- reyting tizimi → [[modellar]] 3-model
-- marosim orqali qonuniylashtirish → [[bloklar]] 2-bo'lim
-- eliksir / tumor → [[bloklar]] 3-bo'lim
+- 12 ayol kengash → [[_common/modellar]] 3-model
+- reyting tizimi → [[_common/modellar]] 3-model
+- marosim orqali qonuniylashtirish → [[_common/bloklar]] 2-bo'lim
+- eliksir / tumor → [[_common/bloklar]] 3-bo'lim
