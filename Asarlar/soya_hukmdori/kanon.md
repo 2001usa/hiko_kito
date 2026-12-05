@@ -72,6 +72,7 @@ Aka-uka: [[Asarlar/sim_5000/kanon]] · [[Asarlar/qishloq_izolyatsiya/kanon]]
 
 ## Siyosat
 - Cid ovoz berish orqali mer bo'ladi (90 ovoz — har xonadondan ikki: xotin va er)
+- mer bo'lgandan keyin jadval Oydinga o'tadi; Cid ramz bo'lib qoladi
 - Ovoz ochiq: har xotin va er nomni baland aytadi, imom tosh bilan sanaydi. Yozuv yo'q.
 - tizimga ochiq qarshi chiqadigan bitta qahramon bor: Anna. U yolg'iz qoladi va yutqazadi
 - **Ochiq:** bob soni — 22 dan boshlanadi, kengayadi
