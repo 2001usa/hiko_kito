@@ -54,7 +54,7 @@ Cid o'tinni qo'yadi.
 
 — Hech narsa. Bitta shart: qachon chaqirsam, kelasan.
 
-Ayol bosh irg'aydi. Kiyinishni boshlamaydi, faqat turadi. Hijobi ikki tugunli — ish hijobi. Uni yechish uchun ikki tugun, boshqa hech narsa kerak emas.
+Ayol bosh irg'aydi. Yechinishni boshlamaydi, faqat turadi. Hijobi ikki tugunli — ish hijobi. Uni yechish uchun ikki tugun, boshqa hech narsa kerak emas. U yengini yechadi, buklab, tokchaga qo'yadi.
 
 Keyingi haftalarda hisob birdan o'n ikkiga chiqadi. Uchtasi pul uchun, ikkitasi lordning ro'yxatidan qo'rqib, to'rttasi qo'shnisi allaqachon qulaganini bilib. Bittasi hech qanday sababsiz — shunchaki kelgan, sababini o'zi ham aytmagan.
 

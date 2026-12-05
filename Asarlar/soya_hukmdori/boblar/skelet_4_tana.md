@@ -23,7 +23,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 - Cid Klara orqasida uch soniya to'xtaydi. Taroq tushadi, u taroqni kaftiga olib, yengga soladi.
 - Chiqish: etak ho'l, dog' qoladi, Klara taroqni tanidi.
 
-### 4-bob — Qarz
+### 4-bob — Qarz (yozilgan)
 - Joy: mer hovlisi, keyin Cidning hovlisi, kechasi.
 - Bir ayol merdan qarz olgan va qaytara olmaydi. Mer qarzni lordga aytish bilan qo'rqitadi. Cid qarzni yopadi — qog'oz o'rniga xizmat.
 - Ikkinchi sahna: boshqa ayol hech qanday richagsiz keladi. Erini kutmaydi, shu bilan keladi.

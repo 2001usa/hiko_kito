@@ -30,6 +30,7 @@ Devor to'rt burchak bo'lib o'ralgan: tosh, balandligi ikki qo'l, tepasi silliq. 
 - A hovlilariga suvni B qatori navbat bilan tashiydi.
 - Devorda teshiklar bor: mushtdek, bel balandligida, latta bilan tiqilgan. Qo'shni hovlining ayvonini ko'rish mumkin. Teshiklar B qatorida, chunki uylar devorni bo'lishadi.
 - Darvoza yonida taxta osig'liq: unga soqchi yog'och bolg'a bilan uradi. Qo'ng'iroq yo'q.
+- Cherkov orqasida shiypon bor: bir nishab tom, somon to'shak, suv tog'orasi. Cid o'sha yerda yashaydi.
 
 ## Uy
 - Bir xona va ayvon. O'choq sharqiy devorda, sandiq shimoliy devorda, kigiz ostida.
@@ -95,7 +96,7 @@ Niqob faqat o'ntalik uchun: ular ko'chada tanilmaydi, lekin ovozi bilan taniladi
 - qizil kristal — Cidniki, yong'oqdek
 - mandragora — uyqu dorisi, o'tlar orasida
 - duo kitobi — Agnesniki, ochilmaydi
-- daftar — merning, ustunlari bor
+- daftar — merning, ustunlari va qarz sahifasi bilan
 - qamchi — soqchiniki, deyarli ishlatilmaydi
 
 ## Chegaralar
