@@ -78,7 +78,7 @@ Tuxumsimon, 70×30–40 km. Sharqiy va g'arbiy qirg'oq — tik qoya. Orolni hech
 | Radar | tog', tosh minora | kuzatuv | 1 |
 | Tamer | shimol | hayvon | 1 |
 
-- Qobiliyatsiz tug'ilganlar Yukchiga beriladi. Ular reytingda eng pastda, lekin och qolmaydi.
+- Kuchsiz qobiliyat bilan tug'ilganlar Yukchiga beriladi. Ular reytingda eng pastda, lekin och qolmaydi.
 - Bolalar sakkiz yoshda tekshiriladi va qobiliyatiga qarab rolga yoziladi. Tekshiruvni Shifokor o'tkazadi.
 
 ## Jismoniy qonunlar

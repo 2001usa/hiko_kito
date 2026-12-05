@@ -61,7 +61,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 ### 9-bob — Reyting
 - Yil: 3. Joy: oziq saqlanadigan joy.
 - Birinchi ro'yxat: kim birinchi oladi.
-- Qobiliyatsizlar oxirida. Och qolmaydi, lekin kam oladi va buni aytmaydi.
+- Kuchsizlar oxirida. Och qolmaydi, lekin kam oladi va buni aytmaydi.
 - Bilim: tartib bor, tartib ovqatdan oldin keladi.
 
 ### 10-bob — Darvoza
@@ -116,7 +116,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 ### 18-bob — O'lchov
 - Yil: 80. Joy: g'arb, ombor.
 - Erituvchi qozonni kattalashtiradi. Filtr endi xizmat qilmaydi — oyiga bir marta sog'iladi.
-- Filtr uyi bo'shab qoladi. Elizabet daftarni boshlaydi: hamma holatni, har teginishni yozadi.
+- Filtr uyi omborga aylanadi. Elizabet daftarni boshlaydi: hamma holatni, har teginishni yozadi.
 - Sobiq filtrlar chiqmaydi, lekin kalit va kod ularga beriladi. Shu kundan matriarxlar boshlanadi.
 - Nima buziladi: filtr odam bo'lishdan chiqadi, manbaga aylanadi.
 
