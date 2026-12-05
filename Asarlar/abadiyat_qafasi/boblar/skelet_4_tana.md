@@ -116,7 +116,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 ### 18-bob — O'lchov
 - Yil: 80. Joy: g'arb, ombor.
 - Erituvchi qozonni kattalashtiradi. Filtr endi xizmat qilmaydi — oyiga bir marta sog'iladi.
-- Filtr uyi bo'shab qoladi. Elizabet eski teginish usulini qog'ozga yozib qo'yadi.
+- Filtr uyi bo'shab qoladi. Elizabet daftarni boshlaydi: hamma holatni, har teginishni yozadi.
 - Sobiq filtrlar chiqmaydi, lekin kalit va kod ularga beriladi. Shu kundan matriarxlar boshlanadi.
 - Nima buziladi: filtr odam bo'lishdan chiqadi, manbaga aylanadi.
 
