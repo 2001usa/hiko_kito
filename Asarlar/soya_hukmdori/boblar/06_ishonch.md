@@ -24,6 +24,20 @@ U kutadi. Duo boshlanmaydi.
 
 — Keyin.
 
+— Hozir o'qing.
+
+Cid unga qaraydi. Keyin o'qiydi — past ovozda, tutilib, ikki jumla. Uchinchisida so'zni almashtiradi.
+
+— "Omon", — deydi Klara. — "Omon qaytar", deb o'qiladi.
+
+Cid to'xtaydi.
+
+— Xo'p. Sen o'qi.
+
+Klara o'qiydi. U to'liq biladi, uch-to'rt jumla, tinch. Tamom bo'lganda qo'llarini yuziga tortadi.
+
+Cid unga qaramaydi. Chiroqni pastroq qiladi.
+
 U supaga o'tiradi, hijobining tugunlarini yechadi. Ikki tugun. Hijobni buklab, supaga qo'yadi. Keyin qo'llarini tizzasiga qo'yadi va kutadi.
 
 Cid uning yoniga o'tirmaydi. Eshik yonida turadi va chiroqni pastroq qiladi.
@@ -38,11 +52,13 @@ Klara javob bermaydi. U nima olishini o'ylamagan. U faqat kelgan.
 
 Keyin Cid keladi.
 
-Sahna uzoq emas va jim. Klara ko'zini yummaydi, shiftga qaraydi, mox orasidan o'tgan yog'ochni sanaydi — bitta, ikki, uch, to'rt. Beshinchisida hisob buziladi.
+U supada yotmaydi, o'tirgancha suyanadi. Etagi ko'tariladi, ko'tarilgancha qoladi.
+
+Sahna uzoq emas va jim. Klara ko'zini yummaydi. U shiftga qaraydi va mox orasidan o'tgan yog'ochni sanaydi — bitta, ikki, uch, to'rt. Beshinchisida hisob buziladi.
 
 Keyin hammasi tugaydi.
 
-Duo o'qilmaydi.
+Duo o'qildi. Endi hech kim eslamaydi.
 
 Klara o'tiradi, hijobini oladi, tugunlarni bog'laydi. Barmoqlari qotib-qotib ketadi, birinchi tugun notekis chiqadi, u yechib qayta bog'laydi.
 
