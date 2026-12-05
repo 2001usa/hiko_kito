@@ -90,7 +90,7 @@ Oydin eshik ortida turadi, qo'llari titraydi. U hovliga chiqmaydi. U o'z uyida, 
 
 Tushdan keyin qo'shnisi tuz so'rab keladi. Oydin beradi. Suhbat odatdagidek boshlanadi va odatdagidan tezroq tugaydi, chunki Oydin qo'llarini qayerga qo'yishni bilmaydi.
 
-Ertasi juma edi. U birinchi marta ikkinchi saflarda turadi va buni hech kim sezmaydi.
+Ertasi juma edi. U birinchi marta uchinchi saflarda turadi va buni hech kim sezmaydi.
 
 Cid o'tinini yorib bo'lib, ketadi. Uning ketishini birgina ayol kuzatadi — Agnes, cherkov yonidan, qo'lida duo kitobi. U hech narsa ko'rmagan. Lekin Oydinning hijobi noto'g'ri bog'langanini payqaydi.
 

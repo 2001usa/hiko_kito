@@ -34,7 +34,7 @@ Sajda hali tugamagan. Oldingi saflarda boshlar ko'tarila boshlaydi — mer orqag
 
 Klara qotib qoladi. Taroq uning oyog'i ostida yotibdi, lekin egilib olish uchun sajdadan keyin bo'sh joy kerak, hozir esa hamma pastda.
 
-Cid ham pastda. U yerga qo'l qo'yadi — sajda holatida, xuddi boshqalar kabi. Keyin u sekin, imomning ovoziga moslab, gapira boshlaydi. Baland, tiniq, bitta jumla:
+Cid ham pastda. U yerga qo'l qo'yadi — sajda holatida, xuddi boshqalar kabi. Barmoqlari taroqqa tegadi. U taroqni kaftiga oladi va peshonasi ostiga yashiradi. Keyin u sekin, imomning ovoziga moslab, gapira boshlaydi. Baland, tiniq, bitta jumla:
 
 — Allohu akbar.
 
