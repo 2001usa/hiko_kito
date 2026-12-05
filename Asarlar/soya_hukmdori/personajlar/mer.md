@@ -6,7 +6,7 @@ updated: 2026-12-05
 
 # Mer
 
-- Yoshi / tabaqasi: ellikdan oshgan, qishloqning eng semiz odami. 45 ga kirmaydi — beva.
+- Yoshi / tabaqasi: ellikdan oshgan, qishloqning eng semiz odami. 45 ga kirmaydi — beva. O'g'li o'n yoshda, chelak sanaydi.
 - Tashqi ko'rinish: hovlidan chiqmaydi, faqat ayvonda o'tiradi. Belbog'ida ombor kaliti. Hovlisiga kirgan har bir kishi avval bosh egadi.
 - Funksiyasi (hikoyada bitta ish): tizimni raqam bilan fosh qila oladigan yagona odam. Daftar uning quroli va kafani.
 - Zaif nuqtasi: daftar. Raqam to'g'ri kelmasa, lord odam yuboradi.
