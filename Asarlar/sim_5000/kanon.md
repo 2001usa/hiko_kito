@@ -12,7 +12,7 @@ Ushbu simulyatsiya modeli insonlarning mutlaq manqurtlashgan, texnologik va ijti
 
 ## O'zak
 Logistika va texnologiya. 5000 kishini klonlash, kastalar va OAV bilan ushlab turish.
-Aka-uka: [[soya_hukmdori/kanon]] · [[qishloq_izolyatsiya/kanon]]
+Aka-uka: [[Asarlar/soya_hukmdori/kanon]] · [[Asarlar/qishloq_izolyatsiya/kanon]]
 
 ## 1. Demografiya va Klonlash Tizimi
 - **Aholi soni:** Qat'iy nazorat ostida 5,000 kishi.

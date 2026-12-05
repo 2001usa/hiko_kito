@@ -1,7 +1,7 @@
 ---
 status: canon
 work: qishloq_izolyatsiya
-updated: 2026-10-30
+updated: 2026-11-26
 ---
 
 # Izolyatsiya Qilingan Oddiy Qishloq (Behind + Cheating)
@@ -10,10 +10,10 @@ Ushbu simulyatsiya texnologiyalarsiz, yopiq (mikro-makon) qishloqda amalga oshir
 
 ## O'zak
 Diniy institut. Cid ilohiy emas, imom; hokimiyat ruhoniylik vakolati va jamoa bosimi orqali.
-Aka-uka: [[soya_hukmdori/kanon]] · [[sim_5000/kanon]]
+Aka-uka: [[Asarlar/soya_hukmdori/kanon]] · [[Asarlar/sim_5000/kanon]]
 
 ## 1. Asosiy Mexanika (Oqsoqol Cid)
-- **Cidning O'rni:** Bu asarda Cid 500 yil yashaydigan yoki mutlaq Ilohiy kuch emas. U oddiygina qishloq oqsoqoli, cherkov yoki masjid rahbari. Tashqaridan qaraganda obro'li, keksa yoki oddiy yigit.
+- **Cidning O'rni:** Bu asarda Cid 500 yil yashaydigan yoki mutlaq Ilohiy kuch emas. U oddiygina qishloq oqsoqoli, cherkov rahbari. Tashqaridan qaraganda obro'li, keksa yoki oddiy yigit.
 - **Behind va Cheating Asosi:** Erkaklar ishda, kitob o'qib yoki chalg'ib turganda ularning yonida, ortida yoki parda orqasida sodir bo'ladigan xiyonat. Bu yerda ayol o'z ehtirosini yashirgan holda kundalik yuz ifodasini saqlab qolishi (poker face) muhim.
 
 ## 2. Arxitektura va "Enteriz" Tizimi
@@ -26,12 +26,9 @@ Aka-uka: [[soya_hukmdori/kanon]] · [[sim_5000/kanon]]
 - **Gipnotik Ovqatlar:** Ayollar uchrashuvlardan qaytgach, o'z taomlariga maxsus o'tlar (mandragora va h.k.) qo'shib erlarini uxlashga yoki e'tiborsizlantirishga majburlashadi.
 
 ## 4. Diniy Manipulyatsiya (Juma va Masjid)
-- **Juma kungi ibodatlar:** Barcha erkaklar majburiy tarzda masjidga (yoki cherkovga) juma ibodatiga yuboriladi. Bu vaqtda qishloq to'liq ayollar va Cid ixtiyorida qoladi.
+- **Juma kungi ibodatlar:** Barcha erkaklar majburiy tarzda cherkovga juma ibodatiga yuboriladi. Bu vaqtda qishloq to'liq ayollar va Cid ixtiyorida qoladi.
 - **Imom va Orqada O'qiladigan Namoz:** Cid diniy murabbiy (imom) niqobida faoliyat yuritadi. Ayollar orqada uzun liboslarda (ostida hech narsa kiymay) joylashadi. Cid "tekshirish" yoki "surani o'rgatish" bahonasida ularning yoniga o'tib, behind amalga oshiradi. 
 - **Moda va Dog'lar:** Joynamoz yoki libosdagi izlar erkaklar tomonidan qandaydir "moda", "diniy poklanish namunasi" yoki "muqaddas yomg'ir izi" deb qabul qilinadi. Erkaklarning soddaligi shunga qadar olib borilgan.
 
 ## 5. Uy Ichidagi Maishiy Suhbatlar
 - Xiyonat shu qadar rutinga aylanib ketganki, ona-qiz ovqat qilayotganda ham huddi kir yoyish yoki mol sog'ish haqida gaplashgandek mexanik tarzda bu jarayonni muhokama qilishadi. Barcha his-tuyg'u, ehtiros faqat ichkarida, erkaklardan yashirilgan "qora quti"da qoladi.
-
----
-> **Chegara:** mustaqil asar. Cid bu yerda ilohiy emas, oddiy oqsoqol.
