@@ -13,13 +13,14 @@ O'zgarmas asoslar. Bu faylni faqat foydalanuvchi tasdig'i bilan o'zgartirish mum
 - tashqi qishloq va tashqi jamiyat yo'q
 - din — Islom, o'zgartirilgan (Gulliver allegoriyasi); arabcha ismlar yo'q
 - Yevropa ko'rinishi + Islom = hayoliy dunyo effekti
+- **Ochiq:** tashqi dunyo → [[_goyalar/tashqi_dunyo_lord]]
 - bino — cherkov, xodim — imom; atamalar aralashmaydi
 
 ## Hajm
 - 30–50 xonadon, 150–250 kishi
 - 45 ayol, 45 er
 - ayollar: 30 oddiy, 10 hijobli (niqob), 5 sadoqatli
-- ismlar: Agnes, Izabella, Klara, Anna, Elza; er: Jack
+- ismlar: Agnes, Izabella, Klara, Anna, Elza; erkaklar: Jack, Tomas, Ralf, Osvald
 
 ## Cid
 - fon qahramoni, nogiron emas
@@ -27,7 +28,7 @@ O'zgarmas asoslar. Bu faylni faqat foydalanuvchi tasdig'i bilan o'zgartirish mum
 - 500 yil umr, yuqori regeneratsiya, kuchli stamina
 - klon **yo'q**; niqobli o'rinbosarlar va AI avatar bor
 - qarilikda oq soqolli oqsoqol
-- hech kimni majburlamaydi; "ayb" erkaklar va ayollarda
+- kuch ishlatmaydi; "ayb" erkaklar va ayollarda
 
 ## Erkaklar
 - rashk yo'q, g'urur bor
@@ -35,12 +36,14 @@ O'zgarmas asoslar. Bu faylni faqat foydalanuvchi tasdig'i bilan o'zgartirish mum
 - kontratseptiv bilan yashaydi
 - hamma bola Cidniki, qonuniy otaga yoziladi
 - erkaklar urushda, ovda, ishda
+- 45 erning hammasi urushda. Mer, 2 soqchi va imom — 45 ga kirmaydigan alohida qatlam: beva, qari yoki uylanmagan erkaklar.
 
 ## Tabaqalar
 - tabaqalar boshidan mavjud, din orqali manipulyatsiya qilinadi
 - A — 93+ ball, ikki qism: inkubator va rekreatsion elita
 - B — zavod va xo'jalik ishchilari
 - C — qora mehnat, kerak bo'lsa surgun
+- Tabaqa tug'ma. Imtihon faqat tabaqa ichida joy suradi.
 
 ## Yoshlar
 - 16 yoshgacha faqat oral
@@ -65,6 +68,7 @@ O'zgarmas asoslar. Bu faylni faqat foydalanuvchi tasdig'i bilan o'zgartirish mum
 ## Siyosat
 - Cid ovoz berish orqali mer bo'ladi (90 ovoz)
 - tizimga ochiq qarshi chiqadigan qahramon yo'q
+- **Ochiq:** bob soni — 22 dan boshlanadi, kengayadi
 
 ## Til va ohang
 - The Boys uslubida ochiq so'kinish, 16+

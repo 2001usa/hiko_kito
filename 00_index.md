@@ -19,6 +19,7 @@ Holat bo'yicha qidiruv: `status: canon`, `status: branch`, `status: rejected`, `
 | 9 Kitob | [[Loyihalar/9_kitob/00_reja]] | — | — | [[Loyihalar/9_kitob/manba_tahlil]] |
 
 Umumiy: [[_common/universe]] · [[_common/bloklar]] · [[_common/modellar]]
+Skelet: [[soya_hukmdori/boblar/skelet_1_qatlam]]
 Xom arxiv: `_arxiv/` — o'qish uchun emas.
 
 `variantlar/` yo'q — har model o'z asar papkasida.
