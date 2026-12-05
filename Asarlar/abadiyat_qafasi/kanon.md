@@ -15,7 +15,7 @@ updated: 2026-10-30
 - Orolda maxsus radiatsiya mavjud: u genlarni buzmaydi, aksincha ularga turli "qobiliyatlar" beradi (kasallik o'rniga qobiliyat paydo bo'ladi).
 - Radiatsiya ta'sirida erkaklarning umri 500 yilga uzayadi, chunki keyingi 5-6 avlodgacha erkak farzand tug'ilmaydi. Erkaklar o'ta tanqis bo'lib qoladi.
 - Ayollar oddiy umr ko'rishadi va jamiyatdagi barcha og'ir ishlarni o'z zimmalariga olishadi. Jekson esa mutlaq hukmdor, "oqsoqol" va nasl qoldiruvchi vazifasini bajaradi.
-- Asosiy ayollar soni 12 ta.
+- Asosiy ayollar soni 12 ta — rol egalari. Matriarxlar alohida 12, keksa sobiq filtrlar.
 - Rol ismi meros: har yangi egasi rolni va ismni oladi. Vera, Eira, Sara, Mariya, Elizabet — besh ism besh rol. Odam almashadi, ism qoladi.
 
 ### 2. Jamiyat Tuzilishi va Qoidalar
