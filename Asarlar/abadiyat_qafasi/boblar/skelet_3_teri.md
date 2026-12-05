@@ -86,7 +86,7 @@ Tuxumsimon, 70×30–40 km. Sharqiy va g'arbiy qirg'oq — tik qoya. Orolni hech
 - Filtr bir kunda o'n ikkidan ko'p teginishni ko'tara olmaydi. O'n ikkidan keyin o'zi yiqiladi va ikki kun tiklanadi.
 - Eliksir: loyga o'xshash, sarg'ish, hidsiz. Ichilsa issiqlik so'nadi. Bir oylik doza — bir barmoqdan to'rt barmoqqacha.
 - Eliksirsiz ikki oy: bo'g'imlar, tishlar, keyin yiqilish. Uch oy: qaytish qiyin.
-- Eliksir zaxirasi qirq yilga yetadi — qirq yil oldin ellik yil edi. Hisobni faqat kengash biladi.
+- Eliksir zaxirasi hozirgi sarf bilan qirq yilga yetadi. Odam ko'paysa, kamayadi. Hisobni faqat kengash biladi.
 
 ## Bog'liq
 [[Asarlar/abadiyat_qafasi/kanon]] · [[Asarlar/abadiyat_qafasi/boblar/skelet_1_qatlam]] · [[Asarlar/abadiyat_qafasi/boblar/skelet_2_mushak]] · [[Asarlar/abadiyat_qafasi/branch]]
