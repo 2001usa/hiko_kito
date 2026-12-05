@@ -23,7 +23,7 @@ Aka-uka: [[Asarlar/sim_5000/kanon]] · [[Asarlar/qishloq_izolyatsiya/kanon]]
 ## Hajm
 - 30–50 xonadon, 150–250 kishi
 - 45 ayol, 45 er
-- ayollar: 30 oddiy, 10 hijobli (niqob), 5 sadoqatli
+- ayollar: 30 oddiy, 10 hijobli (niqob), 5 sadoqatli — beshlik eriga sodiqligini ochiq e'lon qilgan; ular ham qulagan, shuning uchun eng qattiq ushlanadi
 - ismlar: Agnes, Izabella, Klara, Anna, Elza, Nigora; erkaklar: Jack, Tomas, Ralf, Osvald, Bertran
 
 ## Cid
@@ -62,8 +62,7 @@ Aka-uka: [[Asarlar/sim_5000/kanon]] · [[Asarlar/qishloq_izolyatsiya/kanon]]
 - enteriz suyuqligi — qariya va yaroqsizlar uchun
 - tasodifiy tanlov (lotereya effekti) — past tabaqaga umid
 - "baxtli ssenariylar" — ayollar o'zi yozadi, erkaklarga mukofot
-- oylik "Ayollar Kuni" — san'at niqobida
-- oyiga 2 kun ommaviy marosim, ochiq sahna, chodirsiz
+- oyiga 2 kun ommaviy marosim — "Ayollar Kuni", san'at niqobida, ochiq sahna, chodirsiz
 - to'yda poklanish: kuyov yordam beradi, faqat kontratseptivga qasam ichadi
 
 ## Jazo
