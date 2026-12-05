@@ -42,7 +42,7 @@ Va yana. Va yana.
 
 Imom to'xtaydi, boshini ko'taradi, ko'zi ojiz bo'lsa ham ovozni taniydi. U ham takrorlaydi. Saflar ketma-ket qo'shiladi: mer, soqchi, qariyalar, bolalar. Taroqning sharaqlashi takbir ostida qolib ketadi.
 
-Sajda tugaydi. Cid o'rnidan turadi va oldinga yuradi. Klaraga qaramaydi. O'tishda qo'li pastda uning yengiga bir soniya tegadi. Taroq kaftida emas — yengning ichida.
+Sajda tugaydi. Cid o'rnidan turadi va oldinga yuradi. Klaraga qaramaydi. O'tishda qo'li pastda uning yengiga bir soniya tegadi. Taroq kaftida emas — yengning ichida. Klara qo'lini uzatadi: taroq yo'q.
 
 Namozdan keyin odamlar hovlilarga tarqaladi. Mer hovliqib turadi:
 

@@ -8,7 +8,7 @@ updated: 2026-11-26
 
 Qishloqda qirq besh xonadon bor. Har birida bitta er va bitta xotin, ba'zilarida qariyalar, ba'zilarida hali erga berilmagan qizlar. Erkaklar sakkizinchi oydan beri urushda. Qishloq ertalabdan kechgacha ayollar qo'lida: suv, o'tin, mol, xamir, kir, bola. Kechqurun esa hech kim hech kimga hisob bermaydi.
 
-Oydin o'ttiz beshda. Uni qishloqda "toza ayol" deb bilishadi — bu yerda bu so'z maqtov emas, balki lavozim. Juma kuni birinchi saflarda turadi, hijobini boshqalardan balandroq bog'laydi, yetimlarga non ulashadi, eri yo'qligidan hech qachon nolimaydi. Eri shimolda, qora ishda. Oyiga bir marta pul yuboradi, xat yozmaydi.
+Oydin o'ttiz beshda. Uni qishloqda "toza ayol" deb bilishadi — bu yerda bu so'z maqtov emas, balki lavozim. Juma kuni birinchi saflarda turadi, hijobini boshqalardan balandroq bog'laydi, yetimlarga non ulashadi, eri yo'qligidan hech qachon nolimaydi. Eri shimolda, front ortida, qora ishda. Oyiga bir marta pul yuboradi, xat yozmaydi.
 
 Cid uning hovlisida o'tin yoryapti. Qishloqning eng ko'zga tashlanmaydigan bolasi: yigirma yoshda, oriq, yelkalari biroz qiyshiq, ko'zlarini yerdan uzmaydi. Onasi uni bolaligida tashlab ketgan, shundan beri u birovning hovlisida ishlab, birovning oshini yeb yuradi. Erkaklar uni ko'rmaydi. Ayollar esa ko'radi, lekin faqat "bechora" deb.
 
