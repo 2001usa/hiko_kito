@@ -10,7 +10,7 @@ updated: 2026-10-30
 
 ### 1. Kanon (Canon)
 *Asarning o'zgarmas asoslari:*
-- Samolyot halokatga uchrab, 20 dan ortiq ayol va 1 ta erkak (Jekson) sirli orolga tushib qoladi. Dastlabki 3 ta erkakdan biri tasodifan o'lgan, ikkinchisini esa yovvoyi hayvonlar yegan. Faqat Jekson qolgan.
+- Samolyot halokatga uchrab, 20 dan ortiq ayol va 3 erkak sirli orolga tushib qoladi. Erkaklardan biri tasodifan o'lgan, ikkinchisini yovvoyi hayvonlar yegan. Faqat Jekson qolgan.
 - Teleportatsiya ularni halokatdan saqlab qolgan, orol tashqi dunyodan butunlay uzilgan.
 - Orolda maxsus radiatsiya mavjud: u genlarni buzmaydi, aksincha ularga turli "qobiliyatlar" beradi (kasallik o'rniga qobiliyat paydo bo'ladi).
 - Radiatsiya ta'sirida erkaklarning umri 500 yilga uzayadi, chunki keyingi 5-6 avlodgacha erkak farzand tug'ilmaydi. Erkaklar o'ta tanqis bo'lib qoladi.
