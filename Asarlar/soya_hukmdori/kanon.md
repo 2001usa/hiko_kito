@@ -1,7 +1,7 @@
 ---
 status: canon
 work: soya_hukmdori
-updated: 2026-10-29
+updated: 2026-11-26
 ---
 
 # Soya Hukmdori — kanon
@@ -10,7 +10,7 @@ O'zgarmas asoslar. Bu faylni faqat foydalanuvchi tasdig'i bilan o'zgartirish mum
 
 ## Muhit
 - o'rta asrlar Yevropa uslubidagi yopiq qishloq
-- tashqi qishloq va tashqi jamiyat yo'q
+- tashqi qishloq va tashqi jamiyat ko'rsatilmaydi (lord va urushdan tashqari)
 - din — Islom, o'zgartirilgan (Gulliver allegoriyasi); arabcha ismlar yo'q
 - Yevropa ko'rinishi + Islom = hayoliy dunyo effekti
 - **Ochiq:** tashqi dunyo → [[_goyalar/tashqi_dunyo_lord]]
@@ -35,15 +35,14 @@ O'zgarmas asoslar. Bu faylni faqat foydalanuvchi tasdig'i bilan o'zgartirish mum
 - faqat Cid jismonan ishtirok etadi
 - kontratseptiv bilan yashaydi
 - hamma bola Cidniki, qonuniy otaga yoziladi
-- erkaklar urushda, ovda, ishda
-- 45 erning hammasi urushda. Mer, 2 soqchi va imom — 45 ga kirmaydigan alohida qatlam: beva, qari yoki uylanmagan erkaklar.
+- urush vaqtida hammasi frontda; tinchlikda ov, ish, xo'jalik
+- Mer, 2 soqchi va imom — 45 ga kirmaydigan alohida qatlam: beva, qari yoki uylanmagan erkaklar.
 
 ## Tabaqalar
-- tabaqalar boshidan mavjud, din orqali manipulyatsiya qilinadi
+- tabaqalar tug'ma va boshidan mavjud; din orqali manipulyatsiya qilinadi. Imtihon faqat tabaqa ichida joy suradi.
 - A — 93+ ball, ikki qism: inkubator va rekreatsion elita
 - B — zavod va xo'jalik ishchilari
 - C — qora mehnat, kerak bo'lsa surgun
-- Tabaqa tug'ma. Imtihon faqat tabaqa ichida joy suradi.
 
 ## Yoshlar
 - 16 yoshgacha faqat oral
