@@ -30,7 +30,7 @@ Tuxumsimon, 70×30–40 km. Sharqiy va g'arbiy qirg'oq — tik qoya. Orolni hech
 - Hovlilar bir xil o'lchamda. Farq faqat tomda va eshikda.
 - Maydon — qatorlarning kesishgan joyi. O'rtasida sahna: toshdan ko'tarilgan, o'n ikki qadam. Chodir yo'q, tom yo'q, yomg'irda ham qurilmaydi.
 - Maydonning shimoliy chetida Filtr uyi: past eshik, bitta xona, ichida tosh supa va suv tog'orasi. Eshikdan kirgan odam boshini egishga majbur — shift past.
-- Maydonning g'arbiy chetida Eliksir ombori: temir eshik, ikki qulf. Kalit o'n ikki matriarxda va Jeksonda.
+- Maydonning g'arbiy chetida Eliksir ombori: temir eshik, ikki qulf. Kalit o'n ikki matriarxda va Jeksonda; 22-bobdan keyin kengashda.
 - Qishloqning janubiy chetida Charchaganlar hovlisi: eliksirga qaram bo'lganlar, ishlashdan to'xtaganlar. Ular boshqa hech qayerda ko'rinmaydi.
 - Don ombori maydon ostida, lyuk bilan. Lyuk usti marosim kunlari taxta bilan berkitiladi.
 - Qatorlar keyinchalik ko'payadi: A3 dan keyin sharqiy va g'arbiy qator qo'shiladi, mavjudlari uzayadi.
@@ -75,7 +75,7 @@ Tuxumsimon, 70×30–40 km. Sharqiy va g'arbiy qirg'oq — tik qoya. Orolni hech
 | Elektr | g'arb | chiroq, pech | 3 |
 | Tank | darvoza | og'ir yuk, to'siq | 2 |
 | Soya | qishloq | qo'riq, tungi aylanish | 2 |
-| Radar | tog' | kuzatuv | 1 |
+| Radar | tog', tosh minora | kuzatuv | 1 |
 | Tamer | shimol | hayvon | 1 |
 
 - Qobiliyatsiz tug'ilganlar Yukchiga beriladi. Ular reytingda eng pastda, lekin och qolmaydi.
@@ -88,6 +88,13 @@ Tuxumsimon, 70×30–40 km. Sharqiy va g'arbiy qirg'oq — tik qoya. Orolni hech
 - Eliksir: loyga o'xshash, sarg'ish, hidsiz. Ichilsa issiqlik so'nadi. Bir oylik doza — bir barmoqdan to'rt barmoqqacha.
 - Eliksirsiz ikki oy: bo'g'imlar, tishlar, keyin yiqilish. Uch oy: qaytish qiyin.
 - Eliksir zaxirasi hozirgi sarf bilan qirq yilga yetadi. Odam ko'paysa, kamayadi. Hisobni faqat kengash biladi.
+
+## Narsalar
+- plastina — o'qilmaydigan belgilar, g'orda
+- Elizabetning daftari — avloddan avlodga o'tadi, boshidagi yozuvlar o'qilmay qolgan
+- kalitlar — matriarxlarda, 22-bobdan keyin kengashda
+- barmoq o'lchovi — eliksir dozasi uchun
+- kamar — reyting tugunlari
 
 ## Bog'liq
 [[Asarlar/abadiyat_qafasi/kanon]] · [[Asarlar/abadiyat_qafasi/boblar/skelet_1_qatlam]] · [[Asarlar/abadiyat_qafasi/boblar/skelet_2_mushak]] · [[Asarlar/abadiyat_qafasi/branch]]

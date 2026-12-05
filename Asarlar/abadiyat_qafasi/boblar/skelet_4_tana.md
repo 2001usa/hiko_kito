@@ -41,13 +41,14 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 ### 6-bob — Tegish
 - Yil: 1. Joy: g'or ichi, kechasi.
 - Hushi yo'q ayolning orqasiga tasodifan qo'l tekkiziladi. Issiqlik qo'ldan o'tib ketadi, ayol hushiga keladi.
-- Kim tekkizgani esda qolmaydi. Ertasi kuni takrorlanadi.
+- Kim tekkizgani o'sha kechada ovoz chiqarib aytilmaydi. Ertasi kuni takrorlanadi — endi ataylab.
 - "Filtr" so'zi shu bobda aytiladi, birinchi marta, tasodifan.
 
 ### 7-bob — Tartib
 - Yil: 2. Joy: g'or og'zi.
 - Qoida: kim tegsa, o'sha kuni boshqa ish qilmaydi.
 - Navbat yoziladi. "Navbatchi filtr" degan ibora paydo bo'ladi.
+- Birinchi filtr — kechagi ayol. Ismi ro'yxatga yoziladi.
 - Nima buziladi: teginish tanlov emas, majburiyatga aylanadi.
 
 ### 8-bob — O'n ikki
@@ -71,7 +72,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 ### 11-bob — Vodiy
 - Yil: 8. Joy: yo'l oxiri, janubiy tekislik.
 - Tekis yer, don, iliq. G'orni tashlab ketish taklif qilinadi.
-- Qariyalar qarshi, yoshlar yoqlaydi. Kengash ko'pchilik bilan ketadi.
+- Homiladorlar va bolalilar qarshi, yoshlar yoqlaydi. Kengash ko'pchilik bilan ketadi.
 - Bilim: orol kattaroq, lekin kengash hali bilmaydi qanchalik.
 
 ### 12-bob — Qishloq
@@ -93,7 +94,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 - Bilim: masofa ham tanani yeydi.
 
 ### 15-bob — Birinchi qabr
-- Yil: 100. Joy: qishloq cheti.
+- Yil: 45. Joy: qishloq cheti.
 - Halokat avlodidan birinchi tabiiy o'lim. Ayol, ismi kengash ro'yxatida bor.
 - Jekson ko'madi. Hech kim yig'lamaydi — yig'lash hali odat emas.
 - Bilim: Jekson ham qariyapti, lekin sekin.
@@ -115,6 +116,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 - Yil: 150. Joy: g'arb, ombor.
 - Erituvchi qozonni kattalashtiradi. Filtr endi xizmat qilmaydi — oyiga bir marta sog'iladi.
 - Filtr uyi bo'shab qoladi. Elizabet eski teginish usulini qog'ozga yozib qo'yadi.
+- Sobiq filtrlar chiqmaydi, lekin kalit va kod ularga beriladi. Shu kundan matriarxlar boshlanadi.
 - Nima buziladi: filtr odam bo'lishdan chiqadi, manbaga aylanadi.
 
 ### 19-bob — Bilmagan avlod
@@ -138,6 +140,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 ### 22-bob — Kalit
 - Yil: 201. Joy: ombor eshigi.
 - Kengash kalitlarni yig'adi — "tartib uchun". Eshik endi bitta qulf bilan ochiladi.
+- Jekson kalitini beradi: hisobni o'zi yuritmaydi.
 - Vera hisobni o'zi yuritadi. Raqam yana qirq yilga qaytadi.
 - Nima buziladi: hisobni yolg'on aytsa, hech kim tekshira olmaydi.
 

@@ -23,7 +23,7 @@ Bir erkak, yopiq orol, radiatsiya bergan qobiliyatlar. Jekson 500 yil yashab, si
 | A1 Qulash | 1–4 | halokat, teleport, dastlabki o'limlar | 40 kishi | radiatsiya ta'siri ko'rinadi | 20 tirik, 1 erkak | Jekson qobiliyatini yashiradi |
 | A2 Qo'rg'on | 5–9 | omon qolish tartibi, filtr kashfiyoti | g'or | ayol holsizlanadi, teginish tuzatadi | 12 kengash, reyting | birinchi avlod qarishni boshlaydi |
 | A3 Kengayish | 10–14 | orolni ochish, resurs, qobiliyatlar | qishloq | uzoq safar eliksirni talab qiladi | xarita, vodiy | qishloqda tengsizlik |
-| A4 Avlodlar | 15–19 | avlod almashinuvi, yarim xudolar | 100-yil | qizlar onalar kuchini oladi | 800 kishi | Jekson tengdoshlarini ko'madi |
+| A4 Avlodlar | 15–19 | avlod almashinuvi, yarim xudolar | 45-yil | qizlar onalar kuchini oladi | 800 kishi | Jekson tengdoshlarini ko'madi |
 | A5 Inqiroz | 20–23 | eliksir o'g'irligi, fitna | 5000 kishi | zaxira yo'qoladi | 12 matriarx ayblanadi | ishonch tugaydi |
 | A6 Tanazzul | 24–28 | qarish, qobiliyat so'nishi, evolyutsiya | 15000 kishi | yangi avlod eliksirsiz yashaydi | Jekson ortiqcha | tizim Jeksonsiz ishlaydi |
 | A7 Yakun | 29–30 | vafot, afsona | ortiqcha | — | qabr, haykal | — |
