@@ -100,27 +100,27 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 - Bilim: Jekson ham qariyapti, lekin sekin.
 
 ### 16-bob — To'ldirish
-- Yil: 130. Joy: Filtr uyi, maydon.
+- Yil: 70. Joy: Filtr uyi, maydon.
 - Filtr bir kunda yigirma marta chaqiriladi. O'n ikkidan oshadi, yiqiladi, ikki hafta tiklanmaydi.
 - Navbat to'xtaydi. Kengash birinchi marta ochiq aytadi: filtr bitta.
 - Nima buziladi: teginish yetmay qoladi.
 
 ### 17-bob — Qora suv
-- Yil: 140. Joy: g'arb, qozon.
+- Yil: 75. Joy: g'arb, qozon.
 - Kimyogar g'or mineralini tuyadi, filtrning teri bilan qoradi. Qora, achchiq suyuqlik chiqadi.
 - Mineral g'ordan tashiladi. Tashish doimiy vazifaga aylanadi va Eira bilan Sara o'rtasidagi birinchi tortishuv shu yerdan chiqadi.
 - Ichgan odam qaytadi, lekin ko'ngli ayniydi, uch soat yotadi. Keyin ishlaydi.
 - Bilim: teginishsiz ham bo'larkan.
 
 ### 18-bob — O'lchov
-- Yil: 150. Joy: g'arb, ombor.
+- Yil: 80. Joy: g'arb, ombor.
 - Erituvchi qozonni kattalashtiradi. Filtr endi xizmat qilmaydi — oyiga bir marta sog'iladi.
 - Filtr uyi bo'shab qoladi. Elizabet eski teginish usulini qog'ozga yozib qo'yadi.
 - Sobiq filtrlar chiqmaydi, lekin kalit va kod ularga beriladi. Shu kundan matriarxlar boshlanadi.
 - Nima buziladi: filtr odam bo'lishdan chiqadi, manbaga aylanadi.
 
 ### 19-bob — Bilmagan avlod
-- Yil: 160. Joy: qishloq.
+- Yil: 85. Joy: qishloq.
 - Teginishni bilmagan birinchi avlod o'sadi. Ular uchun eliksir non bilan bir qatorda.
 - Jekson tengdoshlarining oxirgisini ko'madi.
 - Bilim: yo'qotish emas, almashtirish bo'ldi.
