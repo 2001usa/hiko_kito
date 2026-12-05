@@ -20,7 +20,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 
 ### 3-bob — Juma (yozilgan)
 - Joy: cherkov, orqa qatorlar.
-- Cid Klara orqasida uch soniya to'xtaydi. Taroq tushadi, u taroqni Klara yengiga soladi.
+- Cid Klara orqasida uch soniya to'xtaydi. Taroq tushadi, u taroqni kaftiga olib, yengga soladi.
 - Chiqish: etak ho'l, dog' qoladi, Klara taroqni tanidi.
 
 ### 4-bob — Qarz
