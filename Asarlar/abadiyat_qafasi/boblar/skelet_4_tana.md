@@ -107,6 +107,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 ### 17-bob — Qora suv
 - Yil: 140. Joy: g'arb, qozon.
 - Kimyogar g'or mineralini tuyadi, filtrning teri bilan qoradi. Qora, achchiq suyuqlik chiqadi.
+- Mineral g'ordan tashiladi. Tashish doimiy vazifaga aylanadi va Eira bilan Sara o'rtasidagi birinchi tortishuv shu yerdan chiqadi.
 - Ichgan odam qaytadi, lekin ko'ngli ayniydi, uch soat yotadi. Keyin ishlaydi.
 - Bilim: teginishsiz ham bo'larkan.
 
@@ -159,6 +160,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 ### 26-bob — Eski hisob
 - Yil: 430. Joy: ombor.
 - Zaxira yetti yil. Kengash tarqatishni kamaytiradi va e'lon qilmaydi.
+- Vera hisobni yangilamaydi: eski raqam qog'ozda turadi.
 - Charchaganlar hovlisi to'ladi. Ular ko'chada ko'rinmaydi.
 
 ### 27-bob — Filtrning oxiri
@@ -181,7 +183,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 ### 30-bob — Haykal
 - Yil: 500, keyin. Joy: maydon, sahna.
 - Sahnaning chetiga tosh haykal qo'yiladi. Yuzi o'xshamaydi.
-- Marosim davom etadi, eliksir tarqatiladi — lekin endi hech kim issiqlikdan o'lmaydi.
+- Marosim davom etadi, eliksir tarqatiladi, lekin so'rovchi kam. Bankalar to'lib qoladi.
 - Oxirgi jumla: haykalga hech kim qaramaydi.
 
 ## Bog'liq

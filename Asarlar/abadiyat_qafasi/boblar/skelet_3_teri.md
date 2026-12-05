@@ -26,13 +26,14 @@ Tuxumsimon, 70×30–40 km. Sharqiy va g'arbiy qirg'oq — tik qoya. Orolni hech
 - G'or endi bo'sh. Hosil yomon bo'lgan yili yoki marosim buzilgan yili odamlar bir necha haftaga u yerga qaytishadi.
 
 ## Qishloq
-- To'rt qator: shimoliy, janubiy, sharqiy, g'arbiy. Har qatorda o'n ikkitadan xonadon, hammasi bir xil o'lchamda. Farq faqat tomda va eshikda.
+- Ikki qator quriladi: shimoliy va janubiy. Har qatorda o'n ikkita joy belgilanadi, lekin o'sha yili faqat o'n to'rt hovli band bo'ladi. Sharqiy va g'arbiy qator keyin qo'shiladi.
+- Hovlilar bir xil o'lchamda. Farq faqat tomda va eshikda.
 - Maydon — qatorlarning kesishgan joyi. O'rtasida sahna: toshdan ko'tarilgan, o'n ikki qadam. Chodir yo'q, tom yo'q, yomg'irda ham qurilmaydi.
 - Maydonning shimoliy chetida Filtr uyi: past eshik, bitta xona, ichida tosh supa va suv tog'orasi. Eshikdan kirgan odam boshini egishga majbur — shift past.
 - Maydonning g'arbiy chetida Eliksir ombori: temir eshik, ikki qulf. Kalit o'n ikki matriarxda va Jeksonda.
 - Qishloqning janubiy chetida Charchaganlar hovlisi: eliksirga qaram bo'lganlar, ishlashdan to'xtaganlar. Ular boshqa hech qayerda ko'rinmaydi.
 - Don ombori maydon ostida, lyuk bilan. Lyuk usti marosim kunlari taxta bilan berkitiladi.
-- Qatorlar keyinchalik ko'payadi. To'rt qator — asos; A3 dan keyin har qator uzayadi va yangi qator qo'shiladi.
+- Qatorlar keyinchalik ko'payadi: A3 dan keyin sharqiy va g'arbiy qator qo'shiladi, mavjudlari uzayadi.
 
 ## Suv
 - Buloq g'or ichida. Suv qizil loy quvurlar bilan pastga, tosh havzaga oqadi. Havza qishloqning shimoliy chetida, qopqog'i temir.
@@ -48,7 +49,7 @@ Tuxumsimon, 70×30–40 km. Sharqiy va g'arbiy qirg'oq — tik qoya. Orolni hech
 - Oyiga ikki kun: birinchi va o'n beshinchi. Qo'ng'iroq bilan boshlanadi.
 - Sahna ochiq. Tartib reyting bo'yicha, yuqoridan pastga. Filtr oldingi qatorda turadi. Jekson sahnada, lekin gapirmaydi — gapiradi Strateg.
 - Kiyim: yelka yopiq, etak tizzadan past, bel kamar bilan bog'langan.
-- Kamar — reyting belgisi. Tugunlar soni: bir, uch, olti. Kamar har kuni taqiladi, ishda ham yechilmaydi.
+- Kamar — reyting belgisi. Tugunlar soni darajani bildiradi: bir tugun — qobiliyatsiz, uch — rol egasi, olti — kengash. Kamar har kuni taqiladi, ishda ham yechilmaydi.
 - Tartib buzilsa, o'sha kuni eliksir berilmaydi. Ikki marta buzsa — bir pog'ona pastga.
 - Marosimdan keyin eliksir tarqatiladi. O'lchov barmoq eni bilan: bir barmoq eng past, to'rt barmoq kengash.
 - Kim marosimda yiqilsa, supaga yotqiziladi, filtr qo'l tekkizadi, keyin uyiga olib ketiladi. O'sha oy reytingdan tushadi.
