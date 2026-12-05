@@ -43,13 +43,15 @@ Devor to'rt burchak bo'lib o'ralgan: tosh, balandligi ikki qo'l, tepasi silliq. 
 - C hovlilarida suv yig'iladi: yomg'irda hovli ko'l bo'ladi, ikki kun loyqa yuradi.
 
 ## Hijob
-Uch xil, uchtasi ham boshqacha bog'lanadi:
+Hijob hamma ayol uchun, uch xil va uchtasi ham boshqacha bog'lanadi.
+Niqob faqat o'ntalik uchun: ular ko'chada tanilmaydi, lekin ovozi bilan taniladi.
 
 | Xil | Tugun | Qachon | Ma'nosi |
 |---|---|---|---|
 | Ish hijobi | ikki tugun, soch va bo'yin | har kuni | "ishlayotgan ayol" |
 | Ibodat hijobi | to'rt tugun, ko'krakka qadar | faqat juma | "pokiza" |
 | Motam hijobi | tugunsiz, orqada bog'lanadi | o'lgan yili | "tegilmaydi" |
+| Niqob | yuzni yopadi, ko'z tirqishi qoladi | faqat o'ntalik | "tanilmaydi" |
 
 - Hijobsiz chiqqan ayol jarimaga tortilmaydi, lekin bir oy gap bo'ladi.
 - Tugun soni ko'paysa, ayol haqidagi taxmin ham ko'payadi. Shuning uchun Oydin to'rt tugun bilan yuradi.

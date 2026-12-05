@@ -7,7 +7,7 @@ updated: 2026-12-05
 # Elza
 
 - Yoshi / tabaqasi: 17, Anna va Jackning qizi, hali xonadon hisobida.
-- Tashqi ko'rinish: onasiga o'xshaydi. Gapiradi, lekin ko'pincha javob bermaydi — onasi ham shunday edi, deb aytishadi.
+- Tashqi ko'rinish: onasiga o'xshaydi. Gapirmaydi. Onasi ham shunday edi, deb aytishadi. Birinchi marta 9-bobda gapiradi.
 - Funksiyasi (hikoyada bitta ish): kuzatuvchi. Devordagi teshiklar orqali ko'radi, hech kim uni hisobga olmaydi.
 - Zaif nuqtasi: yoshi — o'n oltidan endi o'tdi, hali hech kim emas.
 - Nimani yashiradi: ko'rganini. Onasiga ham aytmaydi.
