@@ -20,11 +20,13 @@ Cherkov maydonning narigi betida. Ruhoniy tonggi ibodatdan chiqib, hovlisida o't
 
 Qishloqda qirq besh xonadon bor. Qirq beshtasi ham bir xil emas, lekin hamma bir xil ko'rinishga majbur.
 
-A toifa — o'n xonadon. Uylari maydonga yaqin, tomli, derazalari ko'chaga qaragan. Bu uylarning ayollari quduqqa kelmaydi, suvni ularga olib berishadi. Ular kun bo'yi tikuvchilik qiladi, kashta tikadi, bayramga tayyorlanadi. Ularning vazifasi bitta: ko'zga tashlanadigan, yorqin, sog'lom turish. A toifa ayolining qorni och qolmaydi.
+A toifa — sakkiz xonadon. Uylari maydonga yaqin, tomli, derazalari ko'chaga qaragan. Bu uylarning ayollari quduqqa kelmaydi, suvni ularga olib berishadi. Ular kun bo'yi tikuvchilik qiladi, kashta tikadi, bayramga tayyorlanadi. Ularning vazifasi bitta: ko'zga tashlanadigan, yorqin, sog'lom turish. A toifa ayolining qorni och qolmaydi.
 
-B toifa — o'ttiz xonadon. Qishloqning o'zi shu. Non, sut, o'tin, kir, bola, mol — hammasi shu yerda. Bu uylarning eshigi kun bo'yi ochiq, chunki hamma narsa ko'chada ko'rinib turadi.
+B toifa — o'ttiz bir xonadon. Qishloqning o'zi shu. Non, sut, o'tin, kir, bola, mol — hammasi shu yerda. Bu uylarning eshigi kun bo'yi ochiq, chunki hamma narsa ko'chada ko'rinib turadi.
 
-C toifa — besh xonadon. Uylari devor yonida, soyada. Tomlari oqmaydi, yomg'irda hovlisi ko'l bo'ladi. C toifa ayoli eng og'ir ishni qiladi: hammomning kulini tashiydi, ariq tozalaydi, so'yish paytida qonni yuvadi. Uning kiyimi boshqalarnikidan ikki marta ko'p yamalgan.
+C toifa — olti xonadon. Uylari devor yonida, soyada. Tomlari oqmaydi, yomg'irda hovlisi ko'l bo'ladi. C toifa ayoli eng og'ir ishni qiladi: hammomning kulini tashiydi, ariq tozalaydi, so'yish paytida qonni yuvadi. Uning kiyimi boshqalarnikidan ikki marta ko'p yamalgan.
+
+Tabaqa — boshqa narsa, hijob — boshqa narsa. Ikkovi hech qachon bir-biriga to'g'ri kelmaydi: hijobli ayol ham B toifada bo'lishi mumkin, A toifada ham.
 
 Tabaqa tug'ma emas. Har bahorda imtihon bo'ladi: shifokor kelib, har bir xonadonning ayolini ko'zdan kechiradi, qo'lini, tishini, belini tekshiradi. Ball qo'yiladi. Ball past bo'lsa — xonadon bir pog'ona tushadi. Bir yilda bir pog'ona. Uch yilda uch pog'ona — devor yoniga.
 

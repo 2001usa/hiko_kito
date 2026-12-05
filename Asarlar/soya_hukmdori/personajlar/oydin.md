@@ -12,4 +12,4 @@ updated: 2026-11-26
 - Yashirin ishlari: yetimlar puliga tilla uzuk, qora sehr qog'ozlari, qo'shnini shantaj
 - Cid uni birinchi bo'lib fosh qiladi va qizil kristalga yozib oladi
 
-Manba: t58–60. Kanonda emas, tasdiq kutmoqda.
+Manba: t58–60.
