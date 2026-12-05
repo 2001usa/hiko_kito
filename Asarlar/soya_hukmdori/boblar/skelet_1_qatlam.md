@@ -23,7 +23,7 @@ Cid qishloq ayollarini birma-bir sir orqali o'ziga bog'laydi. Tizim erlar qaytis
 | A1 Yig'ish | 1–6 | har ayol boshqa richag bilan: pul, obro', kibr, mehr, ishonch | hamma ozod | Klara eng qiyin bo'lib chiqadi | 44/45 bo'ysungan — Klara sanalmaydi | Cid charchaydi, takrorlanishdan zerikadi |
 | A2 Sinf | 7–9 | yashirin tartib marosimga aylanadi | 44 ayol | Ayollar Kuni o'tkaziladi | marosim qonuniy, tabaqa mukofot bo'ladi | erkaklar qaytadi |
 | A3 Qaytish | 10–12 | erlar ko'r bo'lib qoladi | erlar uyda | uyqu dorisi | avlod Cidniki, qizlar qo'shiladi | qishloq to'lib, soliq yetmaydi |
-| A4 Hokimiyat | 13–16 | yashirin hokimiyat rasmiyga aylanadi | 45 xonadon bo'ysungan | mer o'ladi | Cid mer, qishloq yopiladi | tashqi ko'rik keladi |
+| A4 Hokimiyat | 13–16 | yashirin hokimiyat rasmiyga aylanadi | 45 xonadon bo'ysungan | mer o'ladi | Cid mer, qishloq yopiladi | Anna isyon qiladi |
 | A5 Sinov | 17–22 | tizim ichkaridan va tashqaridan sinaladi | qafas yopiq | tergovchi savol beradi | tizim yashaydi | Cid hokimiyatdan mahrum, faqat ramz |
 
 ## Halqa zanjiri (bir qator)
