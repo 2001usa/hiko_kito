@@ -1,7 +1,7 @@
 ---
 status: proposal
 work: soya_hukmdori
-updated: 2026-11-26
+updated: 2026-12-05
 ---
 
 # 2. Qishloq hisobi
@@ -28,9 +28,11 @@ C toifa — olti xonadon. Uylari devor yonida, soyada. Tomlari oqmaydi, yomg'ird
 
 Tabaqa — boshqa narsa, hijob — boshqa narsa. Ikkovi hech qachon bir-biriga to'g'ri kelmaydi: hijobli ayol ham B toifada bo'lishi mumkin, A toifada ham.
 
-Tabaqa tug'ma emas. Har bahorda imtihon bo'ladi: shifokor kelib, har bir xonadonning ayolini ko'zdan kechiradi, qo'lini, tishini, belini tekshiradi. Ball qo'yiladi. Ball past bo'lsa — xonadon bir pog'ona tushadi. Bir yilda bir pog'ona. Uch yilda uch pog'ona — devor yoniga.
+Tabaqa tug'ma: qiz onasining toifasida qoladi. Uni faqat imtihon siljitadi, va faqat o'z toifasi ichida.
 
-O'tgan bahorda Anna ikki ball yo'qotdi. Sababi yozilmadi. Uning eri Jack shimolda, urushda, va u bu haqda hech narsa bilmaydi. Anna endi quduqqa o'zi keladi.
+Har bahorda shifokor kelib, har bir xonadonning ayolini ko'zdan kechiradi: qo'lini, tishini, belini tekshiradi. Ball qo'yiladi. Ball past bo'lsa — xonadon o'z toifasi ichida bir pog'ona pastga suradi. Tabaqadan tushish uchun uch yil ketma-ket past ball kerak: uch bahor. Uch bahordan keyin devor yoniga tushasan.
+
+O'tgan bahorda Anna ikki ball yo'qotdi va B ning eng chetiga surildi — Klaraning yonidagi xonadonga. Sababi yozilmadi. Uning eri Jack shimolda, urushda, va u bu haqda hech narsa bilmaydi. Anna endi quduqda oxirgi navbatda turadi. Keyingi bahor u C toifaga tushadi.
 
 Keksalar alohida hisoblanadi. Qishloqda "qariyalar" degan so'z ishlatilmaydi — "ortiqcha" deyiladi. Qishloqning chetida, devor tagida, toshdan yasalgan to'rt burchakli quduq bor: ichi bo'sh, tubi yo'q. Ishlashdan to'xtagan odam shu yerga tushiriladi. Uning ustidan enteriz quyiladi — qalin, sarg'ish, hidsiz suyuqlik. Odam cho'kib ketmaydi, ichida qotadi. Tepasi taxta bilan yopiladi.
 

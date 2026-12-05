@@ -1,7 +1,7 @@
 ---
 status: canon
 work: soya_hukmdori
-updated: 2026-11-26
+updated: 2026-12-05
 ---
 
 # Soya Hukmdori — kanon
@@ -43,7 +43,8 @@ Aka-uka: [[Asarlar/sim_5000/kanon]] · [[Asarlar/qishloq_izolyatsiya/kanon]]
 - Mer, 2 soqchi va imom — 45 ga kirmaydigan alohida qatlam: beva, qari yoki uylanmagan erkaklar.
 
 ## Tabaqalar
-- tabaqalar tug'ma va boshidan mavjud; din orqali manipulyatsiya qilinadi. Imtihon faqat tabaqa ichida joy suradi.
+- tabaqalar tug'ma va boshidan mavjud; din orqali manipulyatsiya qilinadi
+- imtihon faqat tabaqa ichida joy suradi; tabaqadan tushish — uch yil ketma-ket past ball
 - A — 93+ ball, ikki qism: inkubator va rekreatsion elita
 - B — zavod va xo'jalik ishchilari
 - C — qora mehnat, kerak bo'lsa surgun
