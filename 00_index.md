@@ -23,7 +23,9 @@ Qatlamlar: 1 skelet, 2 mushak, 3 teri, 4 tana, 5 kiyim. Nasr yozilganda shu besh
 
 - soya_hukmdori: [[Asarlar/soya_hukmdori/boblar/skelet_1_qatlam]] · [[Asarlar/soya_hukmdori/boblar/skelet_2_mushak]] · [[Asarlar/soya_hukmdori/boblar/skelet_3_teri]] · [[Asarlar/soya_hukmdori/boblar/skelet_4_tana]] · [[Asarlar/soya_hukmdori/boblar/skelet_5_kiyim]]
 - abadiyat_qafasi: [[Asarlar/abadiyat_qafasi/boblar/skelet_1_qatlam]] · [[Asarlar/abadiyat_qafasi/boblar/skelet_2_mushak]] · [[Asarlar/abadiyat_qafasi/boblar/skelet_3_teri]] · [[Asarlar/abadiyat_qafasi/boblar/skelet_4_tana]] · [[Asarlar/abadiyat_qafasi/boblar/skelet_5_kiyim]]
+
 G'oyalar: `_goyalar/` — kirish qutisi, `mos:` maydoni bilan.
+
 Xom arxiv: `_arxiv/` — o'qish uchun emas.
 
 `variantlar/` yo'q — har model o'z asar papkasida.
