@@ -4,7 +4,7 @@ work: umumiy
 updated: 2026-11-26
 ---
 
-# hk_bk — badiiy asarlar ombori
+# hiko_kito — badiiy asarlar ombori
 
 > Matnlar 16+. Ba'zi boblar ochiq mazmun bilan.
 
@@ -23,9 +23,13 @@ Boshlash: [`00_index.md`](00_index.md) · Qoidalar: [`CONVENTIONS.md`](CONVENTIO
 ## Loyihalar
 - [`9_kitob/`](Loyihalar/9_kitob/00_reja.md) — nobadiiy turkum
 
+## G'oyalar
+- [`_goyalar/`](_goyalar/cucold.md) — kirish qutisi
+
 ## Umumiy
 - [`_common/bloklar.md`](_common/bloklar.md)
 - [`_common/modellar.md`](_common/modellar.md)
 - [`_common/universe.md`](_common/universe.md)
+- [_common/referans.md](_common/referans.md)
 
 Xom dump va JSON eksportlar — `_arxiv/`.

@@ -4,6 +4,7 @@ work: umumiy
 updated: 2026-11-26
 mos: [soya_hukmdori, sim_5000]
 ---
+
 ## Mohiyat
 Er xotinining boshqa erkak bilan bo'lganini biladi va bundan g'ururlanadi.
 
