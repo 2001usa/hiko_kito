@@ -40,7 +40,7 @@ Cid unga qaramaydi. Chiroqni pastroq qiladi.
 
 U supaga o'tiradi, hijobining tugunlarini yechadi. Ikki tugun. Hijobni buklab, supaga qo'yadi. Keyin qo'llarini tizzasiga qo'yadi va kutadi.
 
-Cid uning yoniga o'tirmaydi. Eshik yonida turadi va chiroqni pastroq qiladi.
+Cid uning yoniga o'tirmaydi. Eshik yonida turadi.
 
 — Sen hech narsa so'ramading, — deydi u.
 
