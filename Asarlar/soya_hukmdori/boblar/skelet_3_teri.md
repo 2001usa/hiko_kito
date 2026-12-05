@@ -18,7 +18,7 @@ Devor to'rt burchak bo'lib o'ralgan: tosh, balandligi ikki qo'l, tepasi silliq. 
 | Cherkov | maydonning shimoliy betida | qariyalar, 12+ o'g'il bolalar, mer, soqchi — faqat juma |
 | Imom hovlisi | cherkov orqasida | gunoh aytishga kelganlar |
 | Mer hovlisi | g'arbda, darvozasi temir | soliq topshirganlar |
-| Hammom | sharqda, devor tagida | haftada bir, navbat bilan |
+| Hammom | sharqda, devor tagida, C toifa yoqadi | haftada bir, navbat bilan |
 | Ariq | devor bo'ylab, hovlilar orqasida | C toifa |
 | Ortiqcha qudug'i | janubi-g'arbiy burchak, devor tagida | jasad tushirilganda |
 | A qatori | maydonning sharqida, sakkiz hovli | faqat A |
