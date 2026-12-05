@@ -29,7 +29,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 - Ikkinchi sahna: boshqa ayol hech qanday richagsiz keladi. Erini kutmaydi, shu bilan keladi.
 - Chiqish: hisob birdan o'n ikkiga chiqadi.
 
-### 5-bob — Kibr
+### 5-bob — Kibr (yozilgan)
 - Joy: A qatori, Izabella hovlisi.
 - Izabella "men boshqachaman" deb o'zi chaqiradi. Cid kelmaydi, kechiktiradi — kibr shu bilan sinadi.
 - Chiqish: hisob o'ttizga chiqadi. Izabella A da qoladi, lekin endi biladi.

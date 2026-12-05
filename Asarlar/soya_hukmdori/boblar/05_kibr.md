@@ -20,7 +20,7 @@ Ertasi kuni u yana qizni chaqiradi.
 
 — Yana ayt.
 
-Cid kechqurun, quyosh botganda keladi. Izabella uni eshik oldida qoldiradi va matoni buklashda davom etadi. Buklaydi, chetini tekislaydi, sandiqqa qo'yadi. Keyin eshikni ochadi.
+Cid kechqurun, quyosh botganda keladi. Izabella uni eshik oldida qoldiradi va matoni buklashda davom etadi. Buklaydi, chetini tekislaydi, qo'lida ushlab turadi. Keyin eshikni ochadi.
 
 — Sen kechikding.
 
@@ -28,7 +28,7 @@ Cid kechqurun, quyosh botganda keladi. Izabella uni eshik oldida qoldiradi va ma
 
 — Mening ishim ham bor.
 
-U matoga qaraydi.
+Cid matoga qaraydi.
 
 — Buni qayerdan olding?
 
@@ -42,7 +42,7 @@ Izabella qo'lini matodan olmaydi. Bu matoni eri ikki yil oldin yuborgan, va u ik
 
 — Sen chaqirding.
 
-Izabella kuladi. Kulganda ham yuzi o'zgarmaydi.
+Izabella kuladi — qisqa, tishlarini ko'rsatmasdan.
 
 — Mendan nima kerak?
 
