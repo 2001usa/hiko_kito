@@ -52,7 +52,7 @@ Namozdan keyin odamlar hovlilarga tarqaladi. Mer hovliqib turadi:
 
 Hech kim javob bermaydi. Klara ham javob bermaydi — u taroqni tanidi, lekin yengining ichida ekanini hali bilmaydi.
 
-Agnes chiqishda Klaraning yonida to'xtaydi va etagiga qaraydi. Keyin baland, hamma eshitadigan qilib gapiradi:
+Agnes chiqishda Klaraning yonida to'xtaydi. Niqobi bor, ovozi mato ostidan chiqadi. Etagiga qaraydi. Keyin baland, hamma eshitadigan qilib gapiradi:
 
 — Libosingning etagi ho'l. Yer sovuq, bu poklanish yomg'irining izi.
 

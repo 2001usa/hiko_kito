@@ -92,6 +92,6 @@ Tushdan keyin qo'shnisi tuz so'rab keladi. Oydin beradi. Suhbat odatdagidek bosh
 
 Ertasi juma edi. U birinchi marta uchinchi saflarda turadi va buni hech kim sezmaydi.
 
-Cid o'tinini yorib bo'lib, ketadi. Uning ketishini birgina ayol kuzatadi — Agnes, cherkov yonidan, qo'lida duo kitobi. U hech narsa ko'rmagan. Lekin Oydinning hijobi noto'g'ri bog'langanini payqaydi.
+Cid o'tinini yorib bo'lib, ketadi. Uning ketishini birgina ayol kuzatadi — Agnes, cherkov yonidan, yuzi niqobda, qo'lida duo kitobi. U hech narsa ko'rmagan. Lekin Oydinning hijobi noto'g'ri bog'langanini payqaydi.
 
 Shu kuni qishloqda hech narsa o'zgarmaydi.
