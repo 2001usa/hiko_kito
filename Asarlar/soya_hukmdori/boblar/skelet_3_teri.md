@@ -27,6 +27,7 @@ Devor to'rt burchak bo'lib o'ralgan: tosh, balandligi ikki qo'l, tepasi silliq. 
 
 - Maydonning o'rtasida hech narsa yo'q. Yig'ilish bo'lsa, odamlar chetida turadi, o'rtasi bo'sh qoladi.
 - Klaraning hovlisi B ning oxirgisi — C qatoriga tutashgan. Anna o'sha yonidagi hovlida.
+- A hovlilariga suvni B qatori navbat bilan tashiydi.
 - Devorda teshiklar bor: mushtdek, bel balandligida, latta bilan tiqilgan. Qo'shni hovlining ayvonini ko'rish mumkin. Teshiklar B qatorida, chunki uylar devorni bo'lishadi.
 - Darvoza yonida taxta osig'liq: unga soqchi yog'och bolg'a bilan uradi. Qo'ng'iroq yo'q.
 

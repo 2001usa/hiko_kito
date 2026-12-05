@@ -79,6 +79,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 ### 13-bob — Daftar
 - Joy: mer hovlisi, keyin darvoza.
 - Lordning odami soliqni sanaydi: raqam yetmaydi. Mer tushuntiradi, ovozi ko'tariladi.
+- O'sha odam keyin qaytadi: 17-bobda u tergovchi bo'ladi.
 - Marta daftar ostidagi ikkinchi daftarni chiqaradi. Mer shu yerda yiqiladi.
 - Chiqish: mer o'ladi, daftar Cid qo'liga o'tadi.
 
@@ -91,6 +92,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 ### 15-bob — To'qson
 - Joy: maydon, taxta.
 - Mer o'rniga ovoz beriladi. Har xotin va er nomni baland aytadi, imom tosh bilan sanaydi.
+- Lordning odami chetda turadi va yozib oladi, aralashmaydi.
 - To'qson ovoz Cidga. U mer bo'ladi, lekin birinchi kuni daftarni ochmaydi.
 - Chiqish: hokimiyat rasmiy.
 
