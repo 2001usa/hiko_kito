@@ -46,6 +46,9 @@ Hali tanlanmagan. Har biri `proposal` yoki `branch` bo'lib qoladi, to foydalanuv
 - **A3:** o'rinbosarlar kastasi
 
 ## L — manbadan yig'ilmagan
+- [t79–80] erlarning urushdan qaytishi; uyqu dorisi bilan tungi tartib
+- [t81] homiladorlik uchun yashirin raqobat, erlarning maqtanishi
+- [t82] qizlarning onalar ortidan jamiyatga qo'shilishi
 - [t89–90] tergovchi va qafas
 - [t91–93] isyon va ruhiy jazo
 - [t94] Amerika hindulari varianti (K-bo'limga)

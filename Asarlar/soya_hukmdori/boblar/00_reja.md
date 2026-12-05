@@ -30,6 +30,6 @@ Faqat reja, nasr yo'q. Manba: [[kanon]], [[branch]], [[rejected]]. Kanon bo'liml
 ## Ochiq savollar
 
 - Oydin bu repoda hali personaj fayli sifatida yo'q (`personajlar/` da faqat `agnes.md`). Birinchi bobdan oldin `oydin.md` kerak bo'ladi.
-- 8–11-boblar `branch.md` ning L bo'limiga tayanadi (manbadan yig'ilmagan). Foydalanuvchi tanlamaguncha ular reja darajasida qoladi.
+- L bo'limiga tayanadigan boblar: 6, 8, 10, 11, 13, 14. L materiali tanlanmaguncha ular reja darajasida qoladi.
 - Isyon ochiq qo'zg'olon emas: bir ayol sirni aytmoqchi bo'ladi, qolganlar uni yakkalaydi. Tizim yiqilmaydi — kanon saqlanadi.
-- Hozirgi tartibda 13–14-boblar ro'yxat oxirida turibdi, ya'ni ovoz berish va mer saylovi yakunga qo'yilgan.
+- Ovoz berish 12-bobda. 13–14 — yakuniy bosqich: qafas, tergovchi, isyon va jazo.
