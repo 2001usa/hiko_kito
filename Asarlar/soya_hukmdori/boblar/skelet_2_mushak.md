@@ -13,10 +13,10 @@ Nasr yo'q. Kim nimani xohlaydi, kim nima biladi, kim kimga qaram.
 | Personaj | Nimani biladi | Qachon | Kimga aytishi mumkin | Nega aytmaydi |
 |---|---|---|---|---|
 | Cid | hammasini | boshidan | istaganiga | dalil ko'rinmasligi kerak |
-| Oydin | o'z yozuvi, 9 hijobli | 1-bob | ruhoniyga | eri, obro' |
-| Agnes | o'z sirlari, Oydinni sezadi | 3-bob | ruhoniyga | obro', hokimiyat |
+| Oydin | o'z yozuvi, 9 hijobli | 1-bob | imomga | eri, obro' |
+| Agnes | o'z sirlari, Oydinni sezadi | 3-bob | imomga | obro', hokimiyat |
 | Izabella | o'z sirlari | 5-bob | hech kimga | kibr, "men boshqacha" |
-| Klara | Cid bilan bo'lganini | 6-bob | eriga | eri ishonmaydi, uyat |
+| Klara | Cid bilan bo'lganini | 6-bob | eriga | va'da bir tomonlama chiqdi; aytish o'zini ahmoq qilib ko'rsatadi |
 | Anna | Cid va ayollar haqidagi haqiqatni | 8-bob | eriga | qo'rqadi, ishonmaydi |
 | Elza | onasining sirini | 9-bob | onasiga | yoshi, chetda qolish qo'rquvi |
 | Nigora | o'z sirlari | 7-bob | eriga | eri eshitmaydi |

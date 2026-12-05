@@ -15,3 +15,5 @@ updated: 2026-11-26
 
 ## Bog'liq
 Eri: Tomas (frontda). Qo'shnisi: Anna. [[oydin]] uni birinchi bo'lib "eng qiyin" deb ko'rsatadi.
+
+Sinishdan keyin ham aytmaydi: eriga aytish — va'da bir tomonlama bo'lganini tan olish.
