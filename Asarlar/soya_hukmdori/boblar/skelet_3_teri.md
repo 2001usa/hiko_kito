@@ -15,7 +15,7 @@ Devor to'rt burchak bo'lib o'ralgan: tosh, balandligi ikki qo'l, tepasi silliq. 
 |---|---|---|
 | Maydon | o'rtada, tuproq, tekislangan | hamma, kunduzi |
 | Quduq | maydonning janubiy chetida, tosh bilan qoplangan | navbat, tong otmasdan |
-| Cherkov | maydonning shimoliy betida | erkaklar, juma |
+| Cherkov | maydonning shimoliy betida | qariyalar, 12+ o'g'il bolalar, mer, soqchi — faqat juma |
 | Imom hovlisi | cherkov orqasida | gunoh aytishga kelganlar |
 | Mer hovlisi | g'arbda, darvozasi temir | soliq topshirganlar |
 | Hammom | sharqda, devor tagida | haftada bir, navbat bilan |
@@ -32,7 +32,7 @@ Devor to'rt burchak bo'lib o'ralgan: tosh, balandligi ikki qo'l, tepasi silliq. 
 
 ## Uy
 - Bir xona va ayvon. O'choq sharqiy devorda, sandiq shimoliy devorda, kigiz ostida.
-- Sandiqning tagida qog'ozlar va o'ralgan narsalar turadi. Kalit yo'q — qulf kunduzi bir marta, tushlikda yopiladi.
+- Sandiqning tagida qog'ozlar va o'ralgan narsalar turadi. Eshikda qulf bor, ichkaridan yopiladi, kaliti yo'q — kunduzi faqat bir marta, tushlikda.
 - Eshik ichkaridan yog'och xoda bilan berkitiladi. Deraza bitta, kichik, kunduzi ham yopiq.
 - Devorda tokcha: duo kitobi, taroq, igna, ip.
 - Pol tuproq, suv sepib qotirilgan. Ayvon tomi past, ustunga tayangan.
