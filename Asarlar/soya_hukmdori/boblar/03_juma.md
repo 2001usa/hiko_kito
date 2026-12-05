@@ -26,6 +26,8 @@ Cid uning orqasida to'xtaydi va to'xtab qoladi. Bir soniya emas — uch soniya.
 
 Klara buni sezadi. Uning yelkalari qotadi. Qo'llari ko'krakda, barmoqlari bir-biriga kirib ketgan. U boshini ko'tarmaydi, lekin ko'zini yumadi.
 
+Etak ostida issiqlik yurib, pastga tushadi va etagining ichida to'xtaydi.
+
 Yonidagi ayol — Anna — yengil qimirlaydi va shu payt uning yengidan nimadir sirg'alib tushadi.
 
 Taroq. Yog'och, tishlari qisman singan. Tosh yerga tegib, ikki marta sakraydi.
