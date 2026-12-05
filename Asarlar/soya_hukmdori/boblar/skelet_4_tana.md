@@ -69,3 +69,71 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 - Ayollar taomga mandragora qo'shadi. Erlar erta uxlaydi.
 - Birinchi kechada hech kim hech narsa sezmaydi. Ikkinchi kechada ham.
 - Chiqish: kechalar qaytadi.
+
+### 12-bob — Ovoz
+- Joy: maydon, sahna.
+- Hisob ovoz bilan tasdiqlanadi: kimning nomi aytilsa, qolganlar qo'l ko'taradi. Yozuv yo'q, faqat qo'l.
+- Nigora va o'ttiz ayol birinchi marta ochiq turadi. O'n oltidan katta qizlar ro'yxatga qo'shiladi.
+- Chiqish: avlod Cidniki, qizlar qo'shiladi.
+
+### 13-bob — Daftar
+- Joy: mer hovlisi, keyin darvoza.
+- Lordning odami soliqni sanaydi: raqam yetmaydi. Mer tushuntiradi, ovozi ko'tariladi.
+- Marta daftar ostidagi ikkinchi daftarni chiqaradi. Mer shu yerda yiqiladi.
+- Chiqish: mer o'ladi, daftar Cid qo'liga o'tadi.
+
+### 14-bob — Isyon
+- Joy: maydon, sahna oldida.
+- Anna birinchi marta baland gapiradi: "biz sizga erga berilmaganmiz". Nomlar, sanalar aytadi.
+- Ayollar jim. Hech kim qo'shilmaydi.
+- Chiqish: Anna yolg'iz, isyon ochiq.
+
+### 15-bob — To'qson
+- Joy: maydon, taxta.
+- Mer o'rniga ovoz beriladi. Har xotin va er nomni baland aytadi, imom tosh bilan sanaydi.
+- To'qson ovoz Cidga. U mer bo'ladi, lekin birinchi kuni daftarni ochmaydi.
+- Chiqish: hokimiyat rasmiy.
+
+### 16-bob — Devor
+- Joy: darvoza.
+- Darvoza kunduzi ham zanjirlanadi. Sabab: "tashqi ko'rikdan keyin". Ko'rik hali kelmagan.
+- Qishloq yopiladi. Tashqariga chiqish mersiz bo'lmaydi — endi mer Cid.
+- Chiqish: qafas.
+
+### 17-bob — Tergovchi
+- Joy: darvoza, keyin mer hovlisi.
+- Lordning odami keladi: ikki xizmatkor, bitta yozuvchi. Soliqni tekshiradi.
+- Cid uni merning hovlisida emas, o'z hovlisida qabul qiladi.
+- Chiqish: savollar boshlanadi.
+
+### 18-bob — Savol
+- Joy: mer hovlisi.
+- Tergovchi ayollarni birma-bir chaqiradi. Savol hamma uchun bir xil: kechasi nima bo'ladi.
+- Hech kim to'g'ri javob bermaydi. Javoblar bir-biriga o'xshamaydi.
+- Chiqish: tergovchi chalkashadi, lekin qiziqadi.
+
+### 19-bob — Guvoh
+- Joy: mer hovlisi.
+- Klara chaqiriladi. U hammasini biladi va aytsa, qafas buziladi.
+- Klara aytmaydi. "Bilmayman" deydi, tekis, qaramasdan.
+- Chiqish: tergovchi unga ishonmaydi.
+
+### 20-bob — O'nlik
+- Joy: maydon, sahna.
+- Tergovchi marosimni ko'rishni talab qiladi. Marosim kunduzi, chodirsiz o'tkaziladi.
+- O'nlik ochiladi: niqoblar yechiladi, yuzlar ko'rinadi. Tergovchi sanaydi — o'nta.
+- Agnes gapiradi, imom tasdiqlamaydi. U o'sha kundan jim qoladi.
+- Chiqish: o'nlik sinadi.
+
+### 21-bob — Jazo
+- Joy: maydon, keyin C toifa.
+- Anna C toifaga surgun qilinadi. Marta ham — raqamlarni bilgani uchun.
+- Klara qo'shnisining ketganini ko'radi va hech narsa qilmaydi.
+- Chiqish: isyon jazolandi, hech narsa o'zgarmadi.
+
+### 22-bob — Ramz
+- Joy: mer hovlisi, keyin maydon.
+- Tergovchi ketadi. Hisobotda: tartib bor, soliq to'g'ri.
+- Cid mer bo'lib qoladi, lekin jadvalni Oydin tuzadi. Cid hovlida o'tiradi.
+- Marosim davom etadi. Hech kim hech narsani to'xtatmaydi.
+- Oxirgi sahna: Klara birinchi qatorda turadi.
