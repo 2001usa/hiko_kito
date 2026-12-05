@@ -29,6 +29,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 ### 4-bob — Yashirish
 - Yil: 0. Joy: qoya ostidagi to'shak, kechasi.
 - Uch ayol uni kuzatib qoladi va qo'lidagi issiqlikni ko'radi.
+- Uchovi keyin birinchi navbatga yoziladi — guvoh bo'lgani uchun emas, jim turgani uchun.
 - Jekson "hech kimga aytmang" deydi. Bu birinchi kelishuv, og'zaki, guvohsiz.
 - Nima buziladi: yashirish boshlandi, lekin uch kishi biladi.
 
@@ -182,12 +183,13 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 
 ### 29-bob — Qabr
 - Yil: 495. Joy: qishloq cheti.
-- Jekson o'zi uchun qabr qazdiradi. Uch kun ichida o'ladi.
+- Jekson o'zi uchun qabr qazdiradi. Yukchilar kurak bilan yordam beradi. Uch kun ichida o'ladi.
 - Hech kim marosim qilmaydi — qanday ko'mish unutilgan.
 
 ### 30-bob — Haykal
 - Yil: 500, keyin. Joy: maydon, sahna.
 - Sahnaning chetiga tosh haykal qo'yiladi. Yuzi o'xshamaydi.
+- Haykalni Sara qo'yadi: yuzini eslaydigan odam qolmagan.
 - Marosim davom etadi, eliksir tarqatiladi, lekin so'rovchi kam. Bankalar to'lib qoladi.
 - Oxirgi jumla: haykalga hech kim qaramaydi.
 
