@@ -16,7 +16,7 @@ Erkaklar ko'z oldida qoladi, xavf va adrenalin yuqori.
 Kanonning 'hammasi frontda' qoidasiga zid.
 
 ## Nega hozir tanlanmadi
-Kanon "45 erning hammasi urushda" deydi; bu g'oya unga zid.
+Kanon erkaklarni frontga yuborgan; bu variant ularni ko'z oldida qoldirib, xavfni oshiradi.
 
 ## Boshqa asarga mosligi
 frederin

@@ -8,6 +8,10 @@ updated: 2026-11-26
 
 O'zgarmas asoslar. Bu faylni faqat foydalanuvchi tasdig'i bilan o'zgartirish mumkin.
 
+## O'zak
+Sir va shantaj. Cid hokimiyatni ayollarning yashirin qilmishlarini bilish orqali quradi.
+Aka-uka: [[sim_5000/kanon]] · [[qishloq_izolyatsiya/kanon]]
+
 ## Muhit
 - o'rta asrlar Yevropa uslubidagi yopiq qishloq
 - tashqi qishloq va tashqi jamiyat ko'rsatilmaydi (lord va urushdan tashqari)

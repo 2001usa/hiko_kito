@@ -41,6 +41,7 @@ Bu repo — Obsidian ombori. Qoidalar qisqa va majburiy.
 
 ## Asar chegarasi
 Bir asar kanoniga boshqa asar mexanikasi faqat "Qarzga olingan bloklar" bo'limi orqali va havola bilan kiradi. Nusxa ko'chirilmaydi.
+Bir xil qahramonli asarlar (aka-uka) bir-biriga havola qiladi va o'zaklari takrorlanmaydi. O'zak bir asarda band bo'lsa, ikkinchisiga boshqa mexanizm yoziladi.
 
 ## Papka
 - papka — **asar** bo'yicha

@@ -10,6 +10,10 @@ updated: 2026-11-26
 
 Ushbu simulyatsiya modeli insonlarning mutlaq manqurtlashgan, texnologik va ijtimoiy to'liq boshqariladigan yirik sanoat-zavod tipidagi jamiyatini aks ettiradi. Bu olamda Cid nafaqat rahbar, balki "biologik va psixologik markaz" hisoblanadi.
 
+## O'zak
+Logistika va texnologiya. 5000 kishini klonlash, kastalar va OAV bilan ushlab turish.
+Aka-uka: [[soya_hukmdori/kanon]] · [[qishloq_izolyatsiya/kanon]]
+
 ## 1. Demografiya va Klonlash Tizimi
 - **Aholi soni:** Qat'iy nazorat ostida 5,000 kishi.
 - **Klonlash (Sun'iy Ko'payish):** Populyatsiyani barqaror saqlash va inbriding (yaqin qarindoshlik mutatsiyasi) muammolarini hal qilish uchun klonlash texnologiyasi ishlatiladi. Bu tizim Cidning mutlaq hokimiyatini va yagona "tirik" ekanligini anglatadi.

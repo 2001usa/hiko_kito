@@ -16,7 +16,7 @@ Hamma er Jack deb ataladi (2B).
 'Qaysi Jack?' chalkashligi, 45 erkak bitta ismda.
 
 ## Nega hozir tanlanmadi
-Kanonda erkaklar: Jack, Tomas, Ralf, Osvald deb ismlar ajratilgan.
+Kanon har erkakka alohida ism bergan; bitta ism chalkashtiradi.
 
 ## Boshqa asarga mosligi
 —

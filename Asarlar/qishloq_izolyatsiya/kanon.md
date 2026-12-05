@@ -8,6 +8,10 @@ updated: 2026-10-30
 
 Ushbu simulyatsiya texnologiyalarsiz, yopiq (mikro-makon) qishloqda amalga oshirilgan tajriba hisoblanadi. Bu yerda ijtimoiy normalar buzilishi juda yashirin, maishiy va ehtiyotkorlik bilan (behind) sodir bo'ladi. Erkaklar mutlaqo bexabar, sodda qilib ko'rsatiladi.
 
+## O'zak
+Diniy institut. Cid ilohiy emas, imom; hokimiyat ruhoniylik vakolati va jamoa bosimi orqali.
+Aka-uka: [[soya_hukmdori/kanon]] · [[sim_5000/kanon]]
+
 ## 1. Asosiy Mexanika (Oqsoqol Cid)
 - **Cidning O'rni:** Bu asarda Cid 500 yil yashaydigan yoki mutlaq Ilohiy kuch emas. U oddiygina qishloq oqsoqoli, cherkov yoki masjid rahbari. Tashqaridan qaraganda obro'li, keksa yoki oddiy yigit.
 - **Behind va Cheating Asosi:** Erkaklar ishda, kitob o'qib yoki chalg'ib turganda ularning yonida, ortida yoki parda orqasida sodir bo'ladigan xiyonat. Bu yerda ayol o'z ehtirosini yashirgan holda kundalik yuz ifodasini saqlab qolishi (poker face) muhim.
