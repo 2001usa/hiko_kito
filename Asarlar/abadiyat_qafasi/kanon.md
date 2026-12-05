@@ -21,6 +21,10 @@ updated: 2026-10-30
 *Jekson atrofida shakllangan siyosiy va ijtimoiy tizim:*
 Jekson hokimiyatni o'zi boshqaradi. Kengash, reyting va marosim mexanikalari bu olamning o'z kanoni emas — pastdagi "Qarzga olingan bloklar" bo'limiga qarang.
 
+- **Kengash** — reyting bo'yicha o'n ikki rol egasi. Qaror va jadval kengashda.
+- **Matriarxlar** — eng keksa o'n ikki sobiq filtr. Kalit va kod ularda, hokimiyatda emas.
+- Ikki organ aralashmaydi, faqat tasodifan kesishadi. Kengash matriarxga tegishi uchun ayblov kerak.
+
 ### 3. Timeline (Xronologiya)
 *Vaqt o'qidagi o'zgarishlar:*
 - **Boshlang'ich davr:** Odamlarning tabiatga moslashishi, dastlab oddiy g'orda, so'ngra 3 tomondan tog' bilan o'ralgan, xavfsiz va resurslarga boy joyga ko'chib o'tishlari.
