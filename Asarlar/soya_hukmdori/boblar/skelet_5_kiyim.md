@@ -39,6 +39,7 @@ Yaxshi: U qaradi. Keyin eshikka qaradi.
 - Har sahna hisob bilan tugaydi: kim ko'rdi, kim bildi, hisob nechaga chiqdi.
 - Kiyim sahnaning yarmi: nima yechildi, nima yechilmadi, qayerga ilindi.
 - Hissiyot alohida jumlada, sahna ichida emas.
+- Har bobda sahna ko'rsatilmaydi, lekin sahna to'liq yoziladigan boblar bo'lsin — hozircha 6-bob.
 
 ## Kiyim va tana
 - Tana emas, kiyim tasvirlanadi: hijob tuguni, etakning qavati, yengning kengligi.
@@ -58,6 +59,8 @@ Har motiv bobda bir martadan ko'p ishlatilmaydi.
 - Sarlavha — bitta ot yoki ism.
 - Bob "hech narsa o'zgarmadi" bilan tugashi mumkin. Bu susaytirish emas, kuchaytirish.
 - Yakuniy jumla harakat bo'lsin, hukm emas.
+- Hisob bilan tugash shart emas. Har uchinchi bob sahnaning o'rtasida uzilsin.
+- Hisob montaji ketma-ket ikki bobda takrorlanmasin.
 
 ## Taqiqlar
 - "U his qildi", "yuragi uvildi".
