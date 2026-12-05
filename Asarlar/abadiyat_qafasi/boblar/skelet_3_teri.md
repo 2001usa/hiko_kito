@@ -21,6 +21,7 @@ Tuxumsimon, 70×30–40 km. Sharqiy va g'arbiy qirg'oq — tik qoya. Orolni hech
 
 - Qishloqni uch tomondan tog' tishi o'rab turadi. To'rtinchi tomon — Darvoza va sohilga tushadigan yo'l.
 - Darvoza yo'li ikki kishi keng, uch joyda qulagan. Uni ochgan birinchi avlod o'sha yili o'lgan.
+- Darvoza yo'lining uchinchi qulash joyi ostida plastina bor: kaftdek, silliq, o'qilmaydigan belgilar. Uni 10-bobda topishadi va hech kim o'qiy olmaydi.
 - Sohilda uch oynali kema yotadi: yelkoni yirtilgan, qorni qumga ko'milgan. Tuzatish uchun nima kerakligini hech kim bilmaydi, shuning uchun kema tegilmaydi. U borligi bilan "tashqarida dunyo bor" degan yagona dalil.
 - G'or endi bo'sh. Hosil yomon bo'lgan yili yoki marosim buzilgan yili odamlar bir necha haftaga u yerga qaytishadi.
 

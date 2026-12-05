@@ -32,5 +32,5 @@ Bir erkak, yopiq orol, radiatsiya bergan qobiliyatlar. Jekson 500 yil yashab, si
 Halokat → filtr kerak → kengash → orol kerak → avlod kerak → eliksir yetmaydi → o'g'irlik → ishonch tugaydi → evolyutsiya → Jekson ortiqcha → o'lim.
 
 ## Ochiq
-- Orol "laboratoriya" ekanini kim biladi: Jekson taxmin qiladimi yoki faqat oxirida.
-- Eliksir o'g'irligini kim uyushtirgan: kengash a'zosimi yoki tashqi iz.
+- Yopilgan: orol laboratoriya ekanini hech kim bilmaydi. Jekson 24-bobdan shubhalanadi, 28-bobda aytadi, ishonmaydi. Tog'da plastina bor, o'quvchi yo'q.
+- Yopilgan: o'g'irlik yo'q — kengash hisobni soxtalashtiradi. Vera uyushtiradi, maqsad kalitlarni olish va Sarani majburlash.

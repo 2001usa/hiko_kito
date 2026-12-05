@@ -48,5 +48,5 @@ Nasr yo'q. Kim nimani xohlaydi, kim nima biladi.
 
 ## Ochiq
 
-- Elizabet filtrni qachon tushunadi: 20-bobda yoki hech qachon.
-- Sara aytganda kengash kim tomonga o'tadi.
+- Yopilgan: Elizabet filtrni hech qachon tushunmaydi. Tushuntira olmasligi uni yiqitadi.
+- Yopilgan: kengash Vera tomonga o'tadi. Sara yolg'iz qoladi.
