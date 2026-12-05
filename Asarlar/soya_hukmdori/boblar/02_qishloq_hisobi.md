@@ -42,7 +42,7 @@ Yoshlar alohida yashaydi. O'n olti yoshgacha qizlar hovlidan uzoqqa chiqarilmayd
 
 Izabella A toifada. Uning eri boy, shahardan qimmat mato jo'natadi. Izabella maydonda yurganda hech kim unga qaramaydi, chunki qarash odobdan hisoblanadi. U buni biladi va shuning uchun sekin yuradi.
 
-Agnes B toifada, lekin hammaga A toifadek ko'rinadi. Uning qo'lida doim kitob bo'ladi. Kitobni ochib yurmaydi — ko'tarib yuradi. Juma kuni u birinchi saflarda, hijobi tekis, yelkasi tik.
+Agnes B toifada, lekin hammaga A toifadek ko'rinadi. Yuzi niqobda, faqat ko'z tirqishi ko'rinadi. Uning qo'lida doim kitob bo'ladi. Kitobni ochib yurmaydi — ko'tarib yuradi. Juma kuni u birinchi saflarda, hijobi tekis, yelkasi tik.
 
 Klara B toifaning oxirgi xonadonida. Uning hovlisi kichik, lekin toza. U eridan xat kutadi va kutayotganini hech kimga aytmaydi. Xat kelmaydi.
 
