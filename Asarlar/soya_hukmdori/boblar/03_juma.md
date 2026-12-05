@@ -50,9 +50,11 @@ Namozdan keyin odamlar hovlilarga tarqaladi. Mer hovliqib turadi:
 
 Hech kim javob bermaydi. Klara ham javob bermaydi — u taroqni tanidi, lekin yengining ichida ekanini hali bilmaydi.
 
-Ruhoniy chiqishda to'xtaydi, Klaraga qaraydi — to'rtinchi qatorda, hali ham bosh egib turibdi — va sekin gapiradi:
+Agnes chiqishda Klaraning yonida to'xtaydi va etagiga qaraydi. Keyin baland, hamma eshitadigan qilib gapiradi:
 
-— Libosingning etagi ho'l. Yer sovuq, sen yoshsan. Bu poklanish yomg'irining izi, xursand bo'l.
+— Libosingning etagi ho'l. Yer sovuq, bu poklanish yomg'irining izi.
+
+Imom bosh irg'aydi — ko'rmaydi, lekin ovozni eshitdi va tasdiqladi.
 
 Klara bosh irg'aydi.
 
