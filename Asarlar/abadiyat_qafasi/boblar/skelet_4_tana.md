@@ -155,6 +155,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 - Yil: 350. Joy: qishloq, darvoza.
 - Yangi avlodda issiqlik kamayadi. Qobiliyatlar kuchsiz, lekin odam ko'p.
 - Radar minorasi bo'sh qoladi — ko'tariladigan odam qolmagan.
+- Sara taklif qilgan yangi filtrlar yo'li sinalgan va ishlamagan.
 - Bilim: muammo o'z-o'zidan so'nmoqda, lekin hech kim buni bilmaydi.
 
 ### 25-bob — Ortiqcha
