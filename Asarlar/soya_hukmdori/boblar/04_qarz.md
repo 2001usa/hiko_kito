@@ -12,7 +12,7 @@ Merning hovlisida ish tong saharda boshlanadi. Mer supada o'tiradi, daftar tizza
 
 Ayol javob bermaydi.
 
-— Bolang o'lgan kuni kelding. Dori olding. Bola tirik, qarz ham tirik.
+— Bolang o'lay deganda kelding. Dori olding. Bola tirik, qarz ham tirik.
 
 — Bola tirik, — deydi ayol.
 
@@ -32,7 +32,7 @@ Mer boshini ko'taradi.
 
 — Nima bilan? Sendagi narsa — ikki qo'l.
 
-— Bir oy ishlayman. Kechasi, kunduzgi ishdan keyin.
+— Bir oy ishlayman. Tongda, quyosh chiqmasdan. Kechalari bo'sh qoladi.
 
 Mer jim turadi. Barmoqlari daftar chetida. Bir oy ish — yigirma to'qqiz o'lchovdan qimmat. U yozadi: qarz yopildi, bir oy ish, Cid.
 
@@ -40,7 +40,7 @@ Mer jim turadi. Barmoqlari daftar chetida. Bir oy ish — yigirma to'qqiz o'lcho
 
 Cid chelaklarni ko'tarib ketadi.
 
-Kechasi cherkov orqasidagi shiypon. Tomi bir nishab, ichida somon to'shak va suv tog'orasi. Cid o'tin yoqyapti.
+Kechasi cherkov orqasidagi shiypon. Tomi bir nishab, ichida somon to'shak va tog'ora. Cid o'tin yoqyapti.
 
 Ayol eshikda turadi.
 
@@ -64,4 +64,4 @@ O'n ikkinchisi qarzli emas, bolasi kasal ham emas. Hovli darvozasida turadi va k
 
 — Erim kelmaydi, — deydi u.
 
-U o'sha kecha o'n ikkinchi bo'ladi. Cid tongga qadar uxlamaydi, chunki ertaga merning dalasida ishlashi kerak.
+U o'sha kecha o'n ikkinchi bo'ladi. Cid tongga qadar uxlamaydi, chunki ertaga tongda turishi kerak.
