@@ -92,7 +92,7 @@ Tuxumsimon, 70×30–40 km. Sharqiy va g'arbiy qirg'oq — tik qoya. Orolni hech
 ## Narsalar
 - plastina — o'qilmaydigan belgilar, g'orda
 - qog'oz — kam, samolyot yukidan qolgan
-- Elizabetning daftari — avloddan avlodga o'tadi, boshidagi yozuvlar o'qilmay qolgan
+- Elizabetning daftari — avloddan avlodga o'tadi, har avlod uni qayta ko'chiradi, shuning uchun boshi buzilgan
 - kalitlar — matriarxlarda, 22-bobdan keyin kengashda
 - barmoq o'lchovi — eliksir dozasi uchun
 - kamar — reyting tugunlari
