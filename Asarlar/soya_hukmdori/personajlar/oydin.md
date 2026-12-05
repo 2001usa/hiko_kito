@@ -1,5 +1,5 @@
 ---
-status: proposal
+status: canon
 work: soya_hukmdori
 updated: 2026-11-26
 ---

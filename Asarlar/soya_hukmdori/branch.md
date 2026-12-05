@@ -46,6 +46,7 @@ Hali tanlanmagan. Har biri `proposal` yoki `branch` bo'lib qoladi, to foydalanuv
 - **A3:** o'rinbosarlar kastasi
 
 ## L — manbadan yig'ilmagan
+- [t77] rasmiy uch lavozim: ruhoniy, mer, soqchi
 - [t79–80] erlarning urushdan qaytishi; uyqu dorisi bilan tungi tartib
 - [t81] homiladorlik uchun yashirin raqobat, erlarning maqtanishi
 - [t82] qizlarning onalar ortidan jamiyatga qo'shilishi
