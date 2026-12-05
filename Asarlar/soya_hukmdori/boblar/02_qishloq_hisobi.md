@@ -32,7 +32,7 @@ Tabaqa tug'ma: qiz onasining toifasida qoladi. Uni faqat imtihon siljitadi, va f
 
 Har bahorda shifokor kelib, har bir xonadonning ayolini ko'zdan kechiradi: qo'lini, tishini, belini tekshiradi. Ball qo'yiladi. Ball past bo'lsa — xonadon o'z toifasi ichida bir pog'ona pastga suradi. Tabaqadan tushish uchun uch yil ketma-ket past ball kerak: uch bahor. Uch bahordan keyin devor yoniga tushasan.
 
-O'tgan bahorda Anna ikki ball yo'qotdi va B ning eng chetiga surildi — Klaraning yonidagi xonadonga. Sababi yozilmadi. Uning eri Jack shimolda, urushda, va u bu haqda hech narsa bilmaydi. Anna endi quduqda oxirgi navbatda turadi. Keyingi bahor u C toifaga tushadi.
+O'tgan bahorda Anna ikki ball yo'qotdi va B ning eng chetiga surildi — Klaraning yonidagi xonadonga. Sababi yozilmadi. Uning eri Jack shimolda, urushda, va u bu haqda hech narsa bilmaydi. Anna endi eng chetda yashaydi: quduqqa birinchi bo'lib keladi, lekin C toifa xonadonlari yetib kelganda ham chetga chiqib, oxirgi bo'lib suv oladi. Keyingi bahor u C toifaga tushadi.
 
 Keksalar alohida hisoblanadi. Qishloqda "qariyalar" degan so'z ishlatilmaydi — "ortiqcha" deyiladi. Qishloqning chetida, devor tagida, toshdan yasalgan to'rt burchakli quduq bor: ichi bo'sh, tubi yo'q. Ishlashdan to'xtagan odam shu yerga tushiriladi. Uning ustidan enteriz quyiladi — qalin, sarg'ish, hidsiz suyuqlik. Odam cho'kib ketmaydi, ichida qotadi. Tepasi taxta bilan yopiladi.
 
