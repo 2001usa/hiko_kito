@@ -74,6 +74,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 - Joy: maydon, sahna.
 - Hisob ovoz bilan tasdiqlanadi: kimning nomi aytilsa, qolganlar qo'l ko'taradi. Yozuv yo'q, faqat qo'l.
 - Nigora va o'ttiz ayol birinchi marta ochiq turadi. O'n oltidan katta qizlar ro'yxatga qo'shiladi.
+- Sadoqatli beshlik oldingi qatorda turadi, hammaga ko'rinadi.
 - Chiqish: avlod Cidniki, qizlar qo'shiladi.
 
 ### 13-bob — Daftar

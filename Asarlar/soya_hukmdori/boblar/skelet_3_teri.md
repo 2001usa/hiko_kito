@@ -57,6 +57,7 @@ Niqob faqat o'ntalik uchun: ular ko'chada tanilmaydi, lekin ovozi bilan taniladi
 
 - Hijobsiz chiqqan ayol jarimaga tortilmaydi, lekin bir oy gap bo'ladi.
 - Tugun soni ko'paysa, ayol haqidagi taxmin ham ko'payadi. Shuning uchun Oydin to'rt tugun bilan yuradi.
+- Sadoqatli beshlik ibodat hijobini juma kutmasdan kiyadi.
 
 ## Kun tartibi
 - Tong otmasdan: quduq navbati, ikki chelak.
