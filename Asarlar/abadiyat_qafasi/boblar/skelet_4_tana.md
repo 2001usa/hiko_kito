@@ -141,6 +141,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 - Yil: 201. Joy: ombor eshigi.
 - Kengash kalitlarni yig'adi — "tartib uchun". Eshik endi bitta qulf bilan ochiladi.
 - Jekson kalitini beradi: hisobni o'zi yuritmaydi.
+- Ikkinchi qozon quriladi: ishlab chiqarish ko'paytiriladi.
 - Vera hisobni o'zi yuritadi. Raqam yana qirq yilga qaytadi.
 - Nima buziladi: hisobni yolg'on aytsa, hech kim tekshira olmaydi.
 
@@ -169,6 +170,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 ### 27-bob — Filtrning oxiri
 - Yil: 450. Joy: Filtr uyi.
 - Oxirgi filtr o'ladi. Yangi filtr chiqmaydi — avlod so'nmoqda.
+- Eliksir ishlab chiqarish to'xtaydi, qozonlar sovuydi.
 - Elizabet (keksa) filtrni hech qachon tushunmaganini birinchi marta ochiq aytadi.
 - Bilim: tushuntirilmagan narsa o'lib ketdi.
 
