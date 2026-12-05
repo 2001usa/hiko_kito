@@ -35,6 +35,10 @@ Anna. Tabaqadan tushgan, eri qaytgan, ko'rganlarini aytmoqchi bo'ladi. U Klarani
 ## Yakun
 Cid mer bo'lib qoladi, lekin endi u qaror qabul qilmaydi — tizim qaror qiladi. Oxirgi sahna: u o'z uyida mehmon.
 
+Klara tirik qoladi. U ham ichkarida, lekin aytmaydi. U tizimning o'lchovi: oxirigacha bo'ysunmagan yagona ayol, va oxirida ham aytmaydi.
+
 ## Ochiq
-- A5 da tergovchi kim tomonidan yuborilgan: lord, cherkov yoki o'zi.
-- Yakunda Klara tirikmi.
+- Yopilgan: tergovchini lord yuboradi. Mer o'lgan, soliq o'zgargan.
+- Yopilgan: mer raqamdan ushlanadi, keyin qizi aytadi. Daftar eshikni ochadi, qiz yopadi.
+- Yopilgan: Klara oxirida tirik.
+- Ochiq: bob soni. Hozir 22, shift 26. Tugatishda qotadi.

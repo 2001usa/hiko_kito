@@ -54,3 +54,9 @@ Hali tanlanmagan. Har biri `proposal` yoki `branch` bo'lib qoladi, to foydalanuv
 - [t91–93] isyon va ruhiy jazo
 - [t94] Amerika hindulari varianti (K-bo'limga)
 - [t95–96] erini yo'qotgan ayol — 4 yo'l
+
+## Qaror qilingan (2026-12-05)
+- Tergovchini lord yuboradi: mer o'lgan, soliq o'zgargan. (3A)
+- Mer raqamdan ushlanadi, keyin qizi aytadi. (4C)
+- Klara oxirida tirik qoladi. (2A)
+- Bob soni ochiq, shift 26. (1B)
