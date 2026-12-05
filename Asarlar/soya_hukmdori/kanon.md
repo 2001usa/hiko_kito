@@ -13,6 +13,7 @@ O'zgarmas asoslar. Bu faylni faqat foydalanuvchi tasdig'i bilan o'zgartirish mum
 - tashqi qishloq va tashqi jamiyat yo'q
 - din — Islom, o'zgartirilgan (Gulliver allegoriyasi); arabcha ismlar yo'q
 - Yevropa ko'rinishi + Islom = hayoliy dunyo effekti
+- bino — cherkov, xodim — imom; atamalar aralashmaydi
 
 ## Hajm
 - 30–50 xonadon, 150–250 kishi

@@ -16,7 +16,7 @@ Mer hech qachon ko'chaga o'zi chiqmaydi. U ayvonda o'tiradi. Hovlisiga kirgan ha
 
 Soqchi ikkita. Biri kechasi devor bo'ylab yuradi, ikkinchisi kunduzi maydonda turadi. Kechagi navbatchi hozir uxlayapti, kunduzgisi hozir quduq yonida turadi va hech kimga qaramaydi. Uning kamarida qamchi bor. Qamchi ko'pincha ishlatilmaydi, lekin osig'liq turishi yetarli.
 
-Cherkov maydonning narigi betida. Ruhoniy tonggi ibodatdan chiqib, hovlisida o'tiradi. Uning oldiga kelgan ayol tiz cho'kadi va gunohini aytadi. Ruhoniy eshitadi, boshini qimirlatadi, ba'zan "xo'p" deydi. Hech qachon savol bermaydi. Yiliga bir marta, hosil bayramida, u qishloqning eng ko'p gunoh aytgan ayolini olomonga ko'rsatadi va bu "poklanish namunasi" deb e'lon qilinadi.
+Cherkov maydonning narigi betida. Imom tonggi ibodatdan chiqib, hovlisida o'tiradi. Uning oldiga kelgan ayol tiz cho'kadi va gunohini aytadi. Imom eshitadi, boshini qimirlatadi, ba'zan "xo'p" deydi. Hech qachon savol bermaydi. Yiliga bir marta, hosil bayramida, u qishloqning eng ko'p gunoh aytgan ayolini olomonga ko'rsatadi va bu "poklanish namunasi" deb e'lon qilinadi.
 
 Qishloqda qirq besh xonadon bor. Qirq beshtasi ham bir xil emas, lekin hamma bir xil ko'rinishga majbur.
 

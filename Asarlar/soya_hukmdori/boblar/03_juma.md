@@ -30,7 +30,7 @@ Yonidagi ayol — Anna — yengil qimirlaydi va shu payt uning yengidan nimadir 
 
 Taroq. Yog'och, tishlari qisman singan. Tosh yerga tegib, ikki marta sakraydi.
 
-Oldingi saflarda boshlar ko'tariladi. Mer orqaga qaraydi. Soqchi qo'lini kamariga qo'yadi.
+Sajda hali tugamagan. Oldingi saflarda boshlar ko'tarila boshlaydi — mer orqaga qaraydi, soqchi qo'lini kamariga qo'yadi.
 
 Klara qotib qoladi. Taroq uning oyog'i ostida yotibdi, lekin egilib olish uchun sajdadan keyin bo'sh joy kerak, hozir esa hamma pastda.
 
@@ -42,25 +42,21 @@ Va yana. Va yana.
 
 Imom to'xtaydi, boshini ko'taradi, ko'zi ojiz bo'lsa ham ovozni taniydi. U ham takrorlaydi. Saflar ketma-ket qo'shiladi: mer, soqchi, qariyalar, bolalar. Taroqning sharaqlashi takbir ostida qolib ketadi.
 
-Sajda tugaydi. Cid o'rnidan turadi, oldinga yuradi, o'tishda Klaraga qarab ham qaramaydi. Uning qo'li pastda, yonida — va taroq allaqachon kaftida.
-
-Cid uni imomning yoniga, kursi ustiga qo'yadi. Hech kim sezmaydi.
+Sajda tugaydi. Cid o'rnidan turadi va oldinga yuradi. Klaraga qaramaydi. O'tishda qo'li pastda uning yengiga bir soniya tegadi. Taroq kaftida emas — yengning ichida.
 
 Namozdan keyin odamlar hovlilarga tarqaladi. Mer hovliqib turadi:
 
-— Kimning taroqi? Qani, olib ket.
+— Nima tushdi?
 
-Hech kim chiqmaydi. Klara ham chiqmaydi. U taroqni tanidi, lekin olgani bormaydi.
+Hech kim javob bermaydi. Klara ham javob bermaydi — u taroqni tanidi, lekin yengining ichida ekanini hali bilmaydi.
 
-Taroq imomning kursi ustida qoladi.
-
-Ruhoniy chiqishda to'xtaydi, Klaraga qaraydi — uchinchi qatorda, hali ham bosh egib turibdi — va sekin gapiradi:
+Ruhoniy chiqishda to'xtaydi, Klaraga qaraydi — to'rtinchi qatorda, hali ham bosh egib turibdi — va sekin gapiradi:
 
 — Libosingning etagi ho'l. Yer sovuq, sen yoshsan. Bu poklanish yomg'irining izi, xursand bo'l.
 
 Klara bosh irg'aydi.
 
-Uyga qaytgach, u etagini ko'zdan kechiradi: dog' yerda qolgan, yuvib bo'lmaydi. U etakni ichkariga qarab buklab tikib qo'yadi va ertasi kuni boshqa libos kiyadi.
+Uyga qaytgach, u etagini ko'zdan kechiradi: dog' yerda qolgan, yuvib bo'lmaydi. Libosni yechayotganda yengidan taroq sirg'alib tushadi. U bir zum qotadi, keyin taroqni ko'taradi. Kim qaytarganini bilmaydi va hech kimdan so'ramaydi. U etakni ichkariga qarab buklab tikib qo'yadi va ertasi kuni boshqa libos kiyadi.
 
 Cid o'sha kuni kechqurun o'tin yoradi. Hech kim unga o'tgan soatda nima bo'lganini so'ramaydi, chunki hech kim sezmagan.
 
