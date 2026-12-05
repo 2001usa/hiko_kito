@@ -72,6 +72,7 @@ Aka-uka: [[Asarlar/sim_5000/kanon]] · [[Asarlar/qishloq_izolyatsiya/kanon]]
 
 ## Siyosat
 - Cid ovoz berish orqali mer bo'ladi (90 ovoz — har xonadondan ikki: xotin va er)
+- Ovoz ochiq: har xotin va er nomni baland aytadi, imom tosh bilan sanaydi. Yozuv yo'q.
 - tizimga ochiq qarshi chiqadigan qahramon yo'q
 - **Ochiq:** bob soni — 22 dan boshlanadi, kengayadi
 
