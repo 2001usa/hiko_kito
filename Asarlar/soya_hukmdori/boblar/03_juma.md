@@ -58,10 +58,14 @@ Imom bosh irg'aydi — ko'rmaydi, lekin ovozni eshitdi va tasdiqladi.
 
 Klara bosh irg'aydi.
 
-Uyga qaytgach, u etagini ko'zdan kechiradi: dog' yerda qolgan, yuvib bo'lmaydi. Libosni yechayotganda yengidan taroq sirg'alib tushadi. U bir zum qotadi, keyin taroqni ko'taradi. Kim qaytarganini bilmaydi va hech kimdan so'ramaydi. U etakni ichkariga qarab buklab tikib qo'yadi va ertasi kuni boshqa libos kiyadi.
+Uyga qaytgach, u etagini ko'zdan kechiradi: dog' yerda qolgan, yuvib bo'lmaydi. U etakni ichkariga qarab buklab tikib qo'yadi va ertasi kuni boshqa libos kiyadi.
+
+Libosni yechayotganda yengidan taroq sirg'alib tushadi. Klara qotadi. U bu taroqni tanidi — Anna buni yillar bo'yi ishlatadi, tishlari bir tomondan singan. Uning o'z taroqi emas.
+
+Kim qo'yganini bilmaydi va hech kimdan so'ramaydi.
 
 Cid o'sha kuni kechqurun o'tin yoradi. Hech kim unga o'tgan soatda nima bo'lganini so'ramaydi, chunki hech kim sezmagan.
 
-Kechasi, uxlashdan oldin, Klara taroqni sandiqdan chiqarib, yostiq ostiga qo'yadi. U taroqni o'zi yerga tushirib yuborgan deb o'ylaydi.
+Kechasi, uxlashdan oldin, Klara taroqni yostiq ostiga qo'yadi va uzoq vaqt shiftga qaraydi.
 
-Taroq Anna yengidan tushgan edi.
+Taroqni yuborgan odam Annani ham biladi.
