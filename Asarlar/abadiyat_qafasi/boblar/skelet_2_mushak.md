@@ -19,7 +19,7 @@ Nasr yo'q. Kim nimani xohlaydi, kim nima biladi.
 | Ism | Rol | Maqsad | Qo'rquv | Yashiradi |
 |---|---|---|---|---|
 | Vera | Strateg | tartib va reja | tartibsizlik | hokimiyatni yolg'iz ushlash istagi |
-| Eira | Snayper | chegara xavfsizligi | yaqinlikdan keyingi holsizlanish | o'zining birinchi bo'lib qarishini |
+| Eira | Snayper | chegara xavfsizligi | yaqinlikdan keyin holsizlanish | o'zining birinchi bo'lib qarishini |
 | Sara | Muhandis | qurilish | qurilishning to'xtashi | Jeksonni keraksiz deb hisoblashi |
 | Mariya | Fermer | hosil | ochlik | eliksirga qaramligi |
 | Elizabet | Shifokor | filtrni o'rganish | sirning ochilishi | filtrni tushuntira olmasligi |
