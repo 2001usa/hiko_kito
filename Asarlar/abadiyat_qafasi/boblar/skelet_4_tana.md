@@ -182,7 +182,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 - Bilim: dalil bor, o'quvchi yo'q.
 
 ### 29-bob — Qabr
-- Yil: 495. Joy: qishloq cheti.
+- Yil: 500. Joy: qishloq cheti.
 - Jekson o'zi uchun qabr qazdiradi. Yukchilar kurak bilan yordam beradi. Uch kun ichida o'ladi.
 - Hech kim marosim qilmaydi — qanday ko'mish unutilgan.
 
