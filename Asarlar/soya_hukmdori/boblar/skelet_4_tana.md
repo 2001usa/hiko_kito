@@ -136,4 +136,5 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 - Tergovchi ketadi. Hisobotda: tartib bor, soliq to'g'ri.
 - Cid mer bo'lib qoladi, lekin jadvalni Oydin tuzadi. Cid hovlida o'tiradi.
 - Marosim davom etadi. Hech kim hech narsani to'xtatmaydi.
+- Hisob endi nomlarga to'g'ri kelmaydi. Hech kim sanamaydi.
 - Oxirgi sahna: Klara birinchi qatorda turadi.
