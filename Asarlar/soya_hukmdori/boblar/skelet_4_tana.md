@@ -34,7 +34,7 @@ Nasr yo'q. Har bob: qayerda, kim bor, nima o'zgaradi.
 - Izabella "men boshqachaman" deb o'zi chaqiradi. Cid kelmaydi, kechiktiradi — kibr shu bilan sinadi.
 - Chiqish: hisob o'ttizga chiqadi. Izabella A da qoladi, lekin endi biladi.
 
-### 6-bob — Ishonch
+### 6-bob — Ishonch (yozilgan)
 - Joy: o'rmondagi kulba.
 - Bahona: "erlarimiz omon qaytsin deb duo o'qiymiz". Eshik qulf, ichkarida Cid.
 - Klara qulaydi, lekin aytmaydi. Cid taroqni eslatmaydi.

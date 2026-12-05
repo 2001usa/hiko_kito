@@ -42,7 +42,9 @@ Sahna uzoq emas va jim. Klara ko'zini yummaydi, shiftga qaraydi, mox orasidan o'
 
 Keyin hammasi tugaydi.
 
-Klara o'tiradi, hijobini oladi, tugunlarni bog'laydi. Barmoqlari ishonchsiz, birinchi tugun notekis chiqadi, u yechib qayta bog'laydi.
+Duo o'qilmaydi.
+
+Klara o'tiradi, hijobini oladi, tugunlarni bog'laydi. Barmoqlari qotib-qotib ketadi, birinchi tugun notekis chiqadi, u yechib qayta bog'laydi.
 
 — Nega men? — deb so'raydi.
 
@@ -50,7 +52,7 @@ Cid supaga o'tiradi, birinchi marta.
 
 — Sen aytmading.
 
-Klara bu gapni tushunmaydi. Kutadi, u tushuntirsin. Cid tushuntirmaydi.
+Klara bu gapni tushunmaydi. Kutadi. Cid tushuntirmaydi.
 
 U eshikni ochadi. Tashqarida qorong'i, o'rmon jim.
 
